@@ -206,3 +206,75 @@ h1 {
   pointer-events: none;
   opacity: 0.6;         
 }
+
+/* ---------- Infokarte ---------- */
+#info {
+  width: min(28rem, calc(100vw - 2rem));
+  max-height: 80dvh;
+  overflow: auto;
+  padding: 1.5rem;
+  color: var(--yellow);
+  background: var(--bg-deep);
+  border: 2px solid var(--yellow);
+  border-radius: 8px;
+}
+
+#info::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+#info h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+}
+
+.site + .site {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--magenta);
+}
+
+.site h3 {
+  margin: 0 0 0.5rem;
+  color: var(--orange);
+}
+
+.site dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 1rem;
+  margin: 0 0 0.75rem;
+}
+
+.site dt {
+  opacity: 0.7;
+}
+
+.site dd {
+  margin: 0;
+}
+
+
+#info form {
+  margin-top: 1.5rem;
+  text-align: right;
+}
+
+#info form button {
+  min-height: 44px;
+  padding: 0 1.25rem;
+  font: inherit;
+  font-weight: 700;
+  color: var(--bg);
+  background: var(--yellow);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.credits {
+  margin: 1.5rem 0 0;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
