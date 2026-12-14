@@ -3,7 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "scripts": {
+    "scripts": {
+    "data": "node scripts/prepare-data.js",
     "test": "node --test"
   },
   "license": "MIT"
