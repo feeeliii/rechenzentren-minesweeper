@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
     "scripts": {
+    "start": "python3 -m http.server 8000",
     "data": "node scripts/prepare-data.js && node scripts/build-grid.js",
     "test": "node --test"
   },
