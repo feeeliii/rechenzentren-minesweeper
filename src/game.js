@@ -58,3 +58,30 @@ export function neighbors(game, row, col) {
   }
   return result;
 }
+
+/**
+ * Deckt ein Feld auf. Ist es leer (keine Minen drumherum),
+ * werden die Nachbarn automatisch mit aufgedeckt.
+ */
+export function reveal(game, row, col) {
+  const start = game.cells[row]?.[col];
+  if (game.status !== 'playing' || !start?.inGame || start.revealed || start.flagged) return;
+
+  if (start.mine) {
+    start.revealed = true;
+    game.status = 'lost';
+    game.hit = start;
+    return;
+  }
+
+  // Flood Fill: eine Liste von Feldern, die noch aufgedeckt werden müssen
+  const todo = [start];
+  while (todo.length > 0) {
+    const cell = todo.pop();
+    if (cell.revealed || cell.flagged) continue;
+    cell.revealed = true;
+    if (cell.adjacent === 0) {
+      todo.push(...neighbors(game, cell.row, cell.col));
+    }
+  }
+}
