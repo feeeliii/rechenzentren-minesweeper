@@ -43,3 +43,24 @@ export function pointInGeometry(point, geometry) {
   }
   throw new Error(`Unerwarteter Geometrietyp: ${geometry.type}`);
 }
+
+
+/** Alle Ringe einer Geometrie, egal ob Polygon oder MultiPolygon. */
+export function ringsOf(geometry) {
+  if (geometry.type === 'Polygon') return geometry.coordinates;
+  if (geometry.type === 'MultiPolygon') return geometry.coordinates.flat();
+  throw new Error(`Unerwarteter Geometrietyp: ${geometry.type}`);
+}
+
+/** Kleinstes Rechteck, das die ganze Geometrie umschließt. */
+export function boundingBox(geometry) {
+  const points = ringsOf(geometry).flat();
+  const lons = points.map(([lon]) => lon);
+  const lats = points.map(([, lat]) => lat);
+  return {
+    west: Math.min(...lons),
+    east: Math.max(...lons),
+    south: Math.min(...lats),
+    north: Math.max(...lats),
+  };
+}

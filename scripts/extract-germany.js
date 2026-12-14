@@ -5,16 +5,11 @@
  * Ausgabe:  data/raw/germany.geojson
  */
 import { readFile, writeFile } from 'node:fs/promises';
+import { boundingBox } from './lib/geo.js';
 
 const INPUT = 'tmp/countries.geojson';
 const OUTPUT = 'data/raw/germany.geojson';
 
-/** Alle Ringe einer Geometrie, egal ob Polygon oder MultiPolygon. */
-function ringsOf(geometry) {
-  if (geometry.type === 'Polygon') return geometry.coordinates;
-  if (geometry.type === 'MultiPolygon') return geometry.coordinates.flat();
-  throw new Error(`Unerwarteter Geometrietyp: ${geometry.type}`);
-}
 
 async function main() {
   const world = JSON.parse(await readFile(INPUT, 'utf-8'));
@@ -35,14 +30,10 @@ async function main() {
   await writeFile(OUTPUT, JSON.stringify(output) + '\n');
 
   // Ein paar Eckdaten zur Kontrolle
-  const points = ringsOf(germany.geometry).flat();
-  const lons = points.map(([lon]) => lon);
-  const lats = points.map(([, lat]) => lat);
+  const box = boundingBox(germany.geometry);
   console.log(`Geometrie: ${germany.geometry.type}`);
-  console.log(`Punkte:    ${points.length}`);
-  console.log(`Länge:     ${Math.min(...lons).toFixed(2)} bis ${Math.max(...lons).toFixed(2)}`);
-  console.log(`Breite:    ${Math.min(...lats).toFixed(2)} bis ${Math.max(...lats).toFixed(2)}`);
-  console.log(`geschrieben nach ${OUTPUT}`);
+  console.log(`Länge:     ${box.west.toFixed(2)} bis ${box.east.toFixed(2)}`);
+  console.log(`Breite:    ${box.south.toFixed(2)} bis ${box.north.toFixed(2)}`);
 }
 
 main().catch((err) => {
