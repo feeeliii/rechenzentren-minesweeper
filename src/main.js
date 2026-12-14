@@ -45,14 +45,14 @@ function cellElement(cell) {
     el.classList.add('revealed');
     if (cell.mine) {
       el.textContent = SYMBOL_DATACENTER;
-      el.classList.add('hit'); // das getroffene Rechenzentrum
+      el.classList.add('mine', 'hit'); // das getroffene Rechenzentrum
     } else if (cell.adjacent > 0) {
       el.textContent = cell.adjacent;
       el.dataset.n = cell.adjacent;
     }
   } else if (lost && cell.mine && !cell.flagged) {
     // verloren: alle übrigen Rechenzentren zeigen
-    el.classList.add('revealed');
+    el.classList.add('revealed', 'mine');
     el.textContent = SYMBOL_DATACENTER;
   } else if (lost && cell.flagged && !cell.mine) {
     // verloren: falsch gesetzte Flagge

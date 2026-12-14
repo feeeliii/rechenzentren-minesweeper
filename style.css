@@ -1,62 +1,57 @@
-#board {
-  display: grid;
-  grid-template-columns: repeat(var(--cols), 1.75rem);
-  gap: 2px;
+/* ---------- Farben ---------- */
+:root {
+  --bg: #2a0a1f;          /* dunkles Weinrot */
+  --bg-deep: #1a0513;     /* noch dunkler, für aufgedeckte Felder */
+  --magenta: #b0175a;
+  --magenta-light: #d63384;
+  --yellow: #f2e000;
+  --orange: #f7a541;
 }
 
-.cell {
-  width: 1.75rem;
-  height: 1.75rem;
-  padding: 0;
-  font: inherit;
+/* ---------- Grundlayout ---------- */
+* {
+  box-sizing: border-box;
 }
 
-.outside {
-  visibility: hidden;
+body {
+  margin: 0;
+  min-height: 100dvh;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--bg);
+  color: var(--yellow);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  overflow-wrap: anywhere;
 }
 
-/* Verdeckte Felder: erhaben, klickbar */
-.cell {
-  background: #c9ced6;
-  border: 1px solid #9aa1ab;
-  border-radius: 3px;
-  cursor: pointer;
-  font-weight: bold;
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.75rem, 5vw, 3rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  text-align: center;
+  /* versetzte Schatten in Magenta und Orange: ein leichter Glitch-Effekt */
+  text-shadow: 3px 0 var(--magenta), -3px 0 var(--orange);
 }
 
-.cell:hover {
-  background: #b5bcc7;
+#status {
+  margin: 0 0 1rem;
+  max-width: 40rem;
+  text-align: center;
 }
 
-/* Aufgedeckte Felder: flach, hell */
-.cell.revealed {
-  background: #f4f5f7;
-  border-color: #dde0e5;
-  cursor: default;
+[hidden] {
+  display: none !important;
 }
 
-/* Klassische Minesweeper-Farben für die Zahlen */
-.cell[data-n="1"] { color: #1f5fbf; }
-.cell[data-n="2"] { color: #2e7d32; }
-.cell[data-n="3"] { color: #c62828; }
-.cell[data-n="4"] { color: #283593; }
-.cell[data-n="5"] { color: #6d2c1a; }
-.cell[data-n="6"] { color: #00838f; }
-.cell[data-n="7"] { color: #222; }
-.cell[data-n="8"] { color: #757575; }
-
-
-/* Das getroffene Rechenzentrum */
-.cell.hit {
-  background: #e53935;
-  border-color: #b71c1c;
-}
-
-/* Werkzeugleiste */
+/* ---------- Werkzeugleiste ---------- */
 .toolbar {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1rem;
-  align-items: center;
   margin-bottom: 1rem;
 }
 
@@ -68,21 +63,135 @@
   min-height: 44px; /* gut mit dem Finger zu treffen */
   padding: 0 1rem;
   font: inherit;
-  border: 1px solid #9aa1ab;
-  background: #f4f5f7;
+  font-weight: 700;
+  color: var(--yellow);
+  background: transparent;
+  border: 2px solid var(--yellow);
   cursor: pointer;
 }
 
-/* Der aktive Modus */
+.mode button:first-child {
+  border-radius: 6px 0 0 6px;
+}
+
+.mode button:last-child {
+  border-left: none;
+  border-radius: 0 6px 6px 0;
+}
+
 .mode button[aria-pressed="true"] {
-  background: #2b3440;
+  background: var(--yellow);
+  color: var(--bg);
+}
+
+#restart {
+  background: var(--magenta);
+  border-color: var(--magenta);
+  border-radius: 6px;
   color: white;
 }
 
-/* Touch: kein Doppeltipp-Zoom, kein Markieren, kein Lupen-Menü */
+/* ---------- Spielfeld ---------- */
+#board {
+  /* Feldgröße: so groß wie möglich, aber das ganze Raster muss
+     in die Breite UND in die Höhe des Bildschirms passen */
+  --cell: min(
+    calc((100vw - 2rem) / var(--cols)),
+    calc((100dvh - 12rem) / var(--rows))
+  );
+  display: grid;
+  grid-template-columns: repeat(var(--cols), var(--cell));
+}
+
 .cell {
+  width: var(--cell);
+  height: var(--cell);
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: inherit;
+  font-weight: 800;
+  font-size: calc(var(--cell) * 0.55);
+  line-height: 1;
+  color: var(--yellow);
+  background: var(--magenta);
+  /* Rand in Hintergrundfarbe: sieht aus wie eine Lücke zwischen den Feldern */
+  border: 1px solid var(--bg);
+  border-radius: 4px;
+  cursor: pointer;
+  /* Touch: kein Doppeltipp-Zoom, kein Markieren, kein Lupen-Menü */
   touch-action: manipulation;
   user-select: none;
   -webkit-user-select: none;
   -webkit-touch-callout: none;
+}
+
+.cell:hover {
+  background: var(--magenta-light);
+}
+
+.cell.revealed {
+  background: #4a1838; /* gedämpftes Pflaumenrot */
+  cursor: default;
+}
+
+.cell.mine {
+  background: var(--orange);
+}
+
+.cell.hit {
+  background: var(--yellow);
+}
+
+.outside {
+  visibility: hidden;
+}
+
+/* Zahlenfarben, abgestimmt auf den dunklen Hintergrund */
+.cell[data-n="1"] { color: var(--yellow); }
+.cell[data-n="2"] { color: var(--orange); }
+.cell[data-n="3"] { color: #ff6fae; }
+.cell[data-n="4"] { color: #5fd3e6; }
+.cell[data-n="5"] { color: #b799ff; }
+.cell[data-n="6"] { color: #7ef0b0; }
+.cell[data-n="7"] { color: #ffffff; }
+.cell[data-n="8"] { color: #c0c0c0; }
+
+
+
+/* ---------- Querformat: Infos links, Spielfeld rechts ---------- */
+@media (orientation: landscape) {
+  body {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .intro {
+    width: 22rem;
+    flex-shrink: 0;
+  }
+
+  .intro h1 {
+    font-size: 2rem;
+  }
+
+  .intro h1,
+  .intro #status {
+    text-align: left;
+  }
+
+  .toolbar {
+    justify-content: flex-start;
+  }
+
+  #board {
+    /* jetzt fehlt die Breite der Infospalte, dafür gibt es die volle Höhe */
+    --cell: min(
+      calc((100vw - 22rem - 4rem) / var(--cols)),
+      calc((100dvh - 2rem) / var(--rows))
+    );
+  }
 }

@@ -7,15 +7,18 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Rechenzentren-Minesweeper</h1>
-  <p id="status" aria-live="polite"></p>
-  <div class="toolbar">
-    <div class="mode" role="group" aria-label="Was passiert beim Antippen?">
-      <button id="mode-reveal" aria-pressed="true">🔍 Aufdecken</button>
-      <button id="mode-flag" aria-pressed="false">🚩 Flagge</button>
+  <header class="intro">
+    <h1>Rechenzentren-Minesweeper</h1>
+    <p id="status" aria-live="polite"></p>
+    <div class="toolbar">
+      <div class="mode" role="group" aria-label="Was passiert beim Antippen?">
+        <button id="mode-reveal" aria-pressed="true">🔍 Aufdecken</button>
+        <button id="mode-flag" aria-pressed="false">🚩 Flagge</button>
+      </div>
+      <button id="restart" hidden>Neues Spiel</button>
     </div>
-    <button id="restart" hidden>Neues Spiel</button>
-  </div>>
+  </header>
+
   <div id="board"></div>
 
   <script type="module" src="src/main.js"></script>
