@@ -1,5 +1,9 @@
 import { createGame, reveal, toggleFlag } from './game.js';
 
+import { startBackground } from './background.js';
+
+startBackground(document.querySelector('#background'));
+
 // Symbole fürs Spielfeld
 const SYMBOL_DATACENTER = '🗄️';
 const SYMBOL_FLAG = '🚩';
