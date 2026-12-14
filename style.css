@@ -44,3 +44,10 @@
 .cell[data-n="6"] { color: #00838f; }
 .cell[data-n="7"] { color: #222; }
 .cell[data-n="8"] { color: #757575; }
+
+
+/* Das getroffene Rechenzentrum */
+.cell.hit {
+  background: #e53935;
+  border-color: #b71c1c;
+}

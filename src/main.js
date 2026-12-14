@@ -3,12 +3,22 @@ import { createGame, reveal, toggleFlag } from './game.js';
 // Symbole fürs Spielfeld
 const SYMBOL_DATACENTER = '🗄️';
 const SYMBOL_FLAG = '🚩';
+const SYMBOL_WRONG_FLAG = '❌';
+
+// Texte über dem Spielfeld, je nach Spielstand
+const MESSAGES = {
+  playing: 'Deck alle Felder ohne Rechenzentrum auf. Rechtsklick setzt eine Flagge.',
+  lost: 'Du hast ein Rechenzentrum getroffen! So viele sind in Deutschland geplant.',
+  won: 'Geschafft! Du hast alle Rechenzentren umgangen.',
+};
 
 const response = await fetch('data/processed/grid.json');
 const grid = await response.json();
-const game = createGame(grid);
+let game = createGame(grid);
 
 const board = document.querySelector('#board');
+const status = document.querySelector('#status');
+const restart = document.querySelector('#restart');
 board.style.setProperty('--cols', game.cols);
 
 /** Baut das HTML-Element für ein einzelnes Feld. */
@@ -24,27 +34,41 @@ function cellElement(cell) {
   el.dataset.row = cell.row;
   el.dataset.col = cell.col;
 
+  const lost = game.status === 'lost';
+  const won = game.status === 'won';
+
   if (cell.revealed) {
     el.classList.add('revealed');
-    if (cell.mine) el.textContent = SYMBOL_DATACENTER;
-    else if (cell.adjacent > 0) {
+    if (cell.mine) {
+      el.textContent = SYMBOL_DATACENTER;
+      el.classList.add('hit'); // das getroffene Rechenzentrum
+    } else if (cell.adjacent > 0) {
       el.textContent = cell.adjacent;
       el.dataset.n = cell.adjacent;
     }
-  } else if (cell.flagged) {
+  } else if (lost && cell.mine && !cell.flagged) {
+    // verloren: alle übrigen Rechenzentren zeigen
+    el.classList.add('revealed');
+    el.textContent = SYMBOL_DATACENTER;
+  } else if (lost && cell.flagged && !cell.mine) {
+    // verloren: falsch gesetzte Flagge
+    el.textContent = SYMBOL_WRONG_FLAG;
+  } else if (cell.flagged || (won && cell.mine)) {
+    // gesetzte Flaggen; beim Gewinnen bekommen alle Rechenzentren eine
     el.textContent = SYMBOL_FLAG;
   }
 
   return el;
 }
 
-/** Zeichnet das ganze Spielfeld neu. */
+/** Zeichnet das ganze Spielfeld und die Statuszeile neu. */
 function render() {
   board.replaceChildren(...game.cells.flat().map(cellElement));
+  status.textContent = MESSAGES[game.status];
+  restart.hidden = game.status === 'playing';
 }
 
 render();
-
 
 // Linksklick: aufdecken
 board.addEventListener('click', (event) => {
@@ -60,5 +84,11 @@ board.addEventListener('contextmenu', (event) => {
   if (!el) return;
   event.preventDefault(); // kein Browser-Menü öffnen
   toggleFlag(game, Number(el.dataset.row), Number(el.dataset.col));
+  render();
+});
+
+// Neues Spiel
+restart.addEventListener('click', () => {
+  game = createGame(grid);
   render();
 });
