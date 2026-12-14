@@ -1,0 +1,3276 @@
+[
+  {
+    "id": 1,
+    "name": "AI Factory Amberg",
+    "operator": "Polarise Holding GmbH",
+    "owner": "SWI Capital Holding Ltd.",
+    "ownerCountry": "Germany",
+    "type": "Hyperscale",
+    "state": "Bayern",
+    "city": "Amberg (Wertachtal)",
+    "lat": 48.0869,
+    "lon": 10.695,
+    "mw": 120,
+    "plannedStart": "2027-06-01",
+    "sources": [
+      "https://polarise.eu/newsroom/polarise-builds-ai-data-center-amberg-unterallgaeu-march-2026/",
+      "https://www.eqs-news.com/news/corporate/euronext-amsterdam-listed-swi-stoneweg-icona-group-moves-into-ai-compute-with-majority-investment-in-polarise-a-leading-european-nvidia-cloud-partner-creating-a-fully-integrated-european-ai-infrastr/4128a627-2a0e-4ca7-8a60-85d95b5613d8_en",
+      "https://www.datacenter-insider.de/polarise-baut-ai-factory-im-unterallgaeu-a-37c7798a876ee7946b94837764285f64/",
+      "https://www.datacentermap.com/germany/nuremberg/polarise-ai-factory-amberg/",
+      "https://www.wvag.de/polarise-baut-rechenzentrum-fuer-kuenstliche-intelligenz-in-amberg-unterallgaeu-grossraum-augsburg/",
+      "https://www.firmenpresse.de/pressinfo2236696-polarise-baut-rechenzentrum-fuer-kuenstliche-intelligenz-in-amberg-unterallgaeu-grossraum-augsburg.html",
+      "https://www.datacentermap.com/germany/nuremberg/polarise-ai-factory-amberg/specs/",
+      "https://www.kreisbote.de/lokales/allgaeu/in-unterallgaeuer-gemeinde-amberg-soll-ki-rechenzentrum-mit-enormer-kapazitaet-entstehen-94216828.html"
+    ],
+    "mergedFrom": [
+      "AI Factory Amberg - Phase 1",
+      "AI Factory Amberg - Phase 2"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Airpark Merseburg",
+    "operator": null,
+    "owner": "Agrar-Verwaltungsgesellschaft Geiseltal mbH und Münch Energie GmbH & Co. KG",
+    "ownerCountry": "Germany",
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 51.36595023,
+    "lon": 11.94658495,
+    "mw": 180,
+    "plannedStart": null,
+    "sources": [
+      "https://www.mz.de/lokal/merseburg/warum-die-stadt-merseburg-die-mogliche-ansiedlung-von-rechenzentren-im-airpark-kritisch-sieht-4152205",
+      "https://www.mz.de/lokal/merseburg/rechenzentrum-fur-merseburg-investoren-greifen-nach-riesenflache-4239210",
+      "https://www.facebook.com/mzwebde/posts/am-merseburger-airpark-bahnt-sich-ein-coup-an-die-avg-geiseltal-und-m%C3%BCnch-energi/996865412995798/",
+      "https://dserver.bundestag.de/btd/21/049/2104910.pdf"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "AnoMed",
+    "operator": "Universität Lübeck",
+    "owner": "Universität Lübeck",
+    "ownerCountry": "Germany",
+    "type": "University",
+    "state": "Schleswig-Holstein",
+    "city": "Lübeck",
+    "lat": 53.83570618,
+    "lon": 10.70138372,
+    "mw": 1,
+    "plannedStart": "2027-02-01",
+    "sources": [
+      "https://www.datacenter-insider.de/luebeck-plant-ki-rechenzentrum-fuer-medizin-und-forschung-a-a04fdf8dbaa0b154e05dca7318427110/"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "AtlasEdge HAM002",
+    "operator": "AtlasEdge",
+    "owner": "Digital Bridge",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Hamburg",
+    "city": "Ahrensburg",
+    "lat": 53.67874503,
+    "lon": 10.27050567,
+    "mw": 20,
+    "plannedStart": null,
+    "sources": [
+      "https://atlasedge.com/de/atlasedge-baut-rechenzentrum-ham002-in-der-region-hamburg-aus/",
+      "https://www.datacentermap.com/germany/hamburg/atlasedge-ham002/"
+    ],
+    "mergedFrom": [
+      "AtlasEdge HAM002",
+      "ITENOS Rechenzentrum Hamburg-Ahrensburg"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "AtlasEdge LEV002",
+    "operator": "AtlasEdge",
+    "owner": "Digital Bridge",
+    "ownerCountry": "United States",
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 51.05874271,
+    "lon": 7.02015244,
+    "mw": 4.4,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenterdynamics.com/en/news/atlasedge-tops-out-leverkusen-data-center-breaks-ground-in-vienna/",
+      "https://atlasedge.com/atlasedge-accelerates-german-growth-with-second-leverkusen-data-centre/",
+      "https://www.datacentermap.com/germany/cologne/lev002/"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "AWS European Sovereign Cloud - Rechenzentrum Baruth/Mark",
+    "operator": "AWS Germany GmbH",
+    "owner": "Amazon",
+    "ownerCountry": "United States",
+    "type": "Hyperscale",
+    "state": "Brandenburg",
+    "city": "Baruth",
+    "lat": 52.06460103,
+    "lon": 13.52196202,
+    "mw": 930,
+    "plannedStart": null,
+    "sources": [
+      "https://www.rbb24.de/wirtschaft/beitrag/2026/12/brandenburg-rechenzentrum-amazon-aws-baruth-mark-teltow-flaeming.html",
+      "https://sessionnet.owl-it.de/stadt-baruth-mark/bi/si0057.asp?__ksinr=170",
+      "https://www.rb-baruth.de/rechenzentren",
+      "https://www.rnd.de/politik/rechenzentren-boom-im-osten-das-wasser-wird-zur-streitfrage-KMDQZY5RINHPJHBRDPO6YW5O3A.html",
+      "https://netzikon.net/misc/rechenzentren/standort/amazon-web-services-baruth-mark.html",
+      "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/massen/307913/78-mrd-euro-amazon-plant-rechenzentren-in-baruth-und-massen.html"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "AWS European Sovereign Cloud - Rechenzentrum Massen (Finsterwalde/Elbe-Elster)",
+    "operator": "AWS Germany GmbH",
+    "owner": "Amazon",
+    "ownerCountry": "United States",
+    "type": "Hyperscale",
+    "state": "Brandenburg",
+    "city": "Finsterwalde (Elbe-Elster)",
+    "lat": 51.63572311,
+    "lon": 13.73914809,
+    "mw": 200,
+    "plannedStart": null,
+    "sources": [
+      "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/elbe-elster/massen/307913/78-mrd-euro-amazon-plant-rechenzentren-in-baruth-und-massen.html",
+      "https://www.datacenter-insider.de/aws-baut-rechenzentrum-bei-finsterwalde-im-gewerbegebiet-massen-a-4d9b9567a4bcf8f12f5307d6d5a95b57/",
+      "https://www.lkee.de/Unser-Landkreis/PressPI-Digitaler-Meilenstein-im-Landkreis-Elbe-Elster.php?object=tx,2112.1&ModID=7&FID=2112.5956.1&NavID=2112.7",
+      "https://www.radiocottbus.de/lausitz-news/2026/01/15/amazon-baut-rechenzentrum-in-massen-bei-finsterwalde/"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "AWS Obertshausen",
+    "operator": "AWS",
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Hessen",
+    "city": "Obertshausen-Hausen",
+    "lat": 50.08425307,
+    "lon": 8.86965742,
+    "mw": 20,
+    "plannedStart": null,
+    "sources": [
+      "https://www.op-online.de/region/obertshausen/fuer-fragen-an-aws-ist-es-noch-zu-frueh-94520884.html",
+      "https://www.op-online.de/region/obertshausen/amazon-will-rechenzentrum-in-obertshausen-bauen-rat-verweigert-grundsatzbeschluss-94481343.html",
+      "https://www.op-online.de/region/obertshausen/auf-der-ymos-brache-soll-eine-serverfarm-entstehen-94476056.html"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "AWS-Rechenzentrum Schöneck-Kilianstädten",
+    "operator": "Amazon Web Services",
+    "owner": "Amazon",
+    "ownerCountry": "United States",
+    "type": "Hyperscale",
+    "state": "Hessen",
+    "city": "Schöneck",
+    "lat": 50.20707232,
+    "lon": 8.86600846,
+    "mw": 100,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacentermap.com/germany/frankfurt/amazon-aws-schoneck/specs/",
+      "https://www.lebenswertes-schoeneck.de/kritikpunkte-rechenzentrum/",
+      "https://www.op-online.de/region/main-kinzig-kreis/schoeneck/buergerinitiative-bewertet-plaene-fuer-rechenzentrum-weiter-kritisch-94194885.html",
+      "https://www.datacenter-insider.de/aws-rechenzentrum-soll-schoeneck-aus-der-schuldenkrise-fuehren-a-bbf8c53c2949f395c703a3a804fc7314/",
+      "https://vorsprung-online.de/mkk/schoeneck/schoeneck/amazon-rechenzentrum-sch%C3%B6neck-undurchsichtiges-verfahren.html",
+      "https://www.lebenswertes-schoeneck.de/aktuelle-planung/"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "AWS-Rechenzentrumscampus Maintal-West",
+    "operator": "Amazon Web Sevices",
+    "owner": "Amazon",
+    "ownerCountry": null,
+    "type": null,
+    "state": "Hessen",
+    "city": "Maintal-West",
+    "lat": 50.14270726,
+    "lon": 8.78633402,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.hessenschau.de/wirtschaft/rechenzentrum-in-maintal-amazon-tochter-aws-geht-neue-wege-v1,maintal-aws-rechenzentrum-100.html",
+      "https://www.vorsprung-online.de/mkk/maintal/maintal/amazon-informiert-%C3%BCber-geplantes-rechenzentrum.html",
+      "https://www.datacenter-insider.de/maintal-jetzt-plant-aws-hier-ein-rechenzentrum-a-fb8825b31fbe5e1ed92eda8450a72252/",
+      "https://www.maintal.de/maintal-west",
+      "https://www.hanauer.de/region/maintal/stadt-maintal-bekommt-zwei-rechenzentren-93980457.html"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Bad Langensalza",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 51.13074,
+    "lon": 10.62123,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.thueringer-allgemeine.de/lokales/unstrut-hainich-kreis/article413189140/125000-euro-fuer-den-flugplatz-rueckzug-unternehmer-und-stadtrat-soll-geld-geboten-haben.html",
+      "https://badlangensalza.de/rathaus/stadtentwicklung-und-wirtschaftsfoerderung/planung/bebauungsplaene/"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Bad Lippspringe",
+    "operator": "YEXIO",
+    "owner": "Palladio Partners",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Nordrhein-Westfalen",
+    "city": "Bad Lippspringe",
+    "lat": 51.77786875,
+    "lon": 8.79000083,
+    "mw": 4,
+    "plannedStart": "2026-01-01",
+    "sources": [
+      "https://www.datacenter-insider.de/spatenstich-fuer-yexio-datacenter-in-bad-lippspringe-a-ca25c0f252b5f4224498c561613be043/",
+      "https://hochtief-pppsolutions.de/de/aktuelles/details/hochtief-und-palladio-partners-starten-bau-eines-yexio-rechenzentrums-in-bad-lippspringe",
+      "https://www.palladio-partners.com/de/aktuelles/hochtief-und-palladio-partners-starten-bau-eines-yexio-rechenzentrums-in-bad-lippspringe/",
+      "https://www.radiohochstift.de/nachrichten/kreis-paderborn/hunderte-millionen-euro-fuer-bad-lippspringer-rechenzentrum.html",
+      "https://www.westfalen-blatt.de/owl/kreis-paderborn/bad-lippspringe/spatenstich-digitales-zukunftsprojekt-3279785",
+      "https://www.westfalen-blatt.de/owl/kreis-paderborn/bad-lippspringe/neubau-baustelle-besichtigung-carsten-linnemann-yexio-rechenzentrum-3511520",
+      "https://www.datacentermap.com/germany/paderborn/yexio-bad-lippspringe/",
+      "https://www.westfalen-blatt.de/owl/kreis-paderborn/bad-lippspringe/neubau-baustelle-besichtigung-carsten-linnemann-yexio-rechenzentrum-3511520?pid=true&ueg=default"
+    ],
+    "mergedFrom": [
+      "Bad Lippspringe - Phase 1",
+      "Bad Lippspringe - Phase 2"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Bad Mergentheim",
+    "operator": "Data Center Group",
+    "owner": "Caritas Krankenhaus",
+    "ownerCountry": "Germany",
+    "type": "Enterprise",
+    "state": "Baden-Württemberg",
+    "city": "Bad Mergentheim",
+    "lat": 49.52821282,
+    "lon": 9.77743736,
+    "mw": 0.22,
+    "plannedStart": "2026-08-14",
+    "sources": [
+      "https://www.datacenter-insider.de/ein-ki-faehiges-rechenzentrum-fuer-die-barmherzigen-brueder-a-e397b6e5b9165f30509e4dc89379fbe3/",
+      "https://www.datacentermap.com/germany/bad-mergentheim/caritas-krankenhaus-bad-mergentheim/",
+      "https://datacenter-group.com/de/news-stories/artikel/spatenstich-fuer-neues-rechenzentrum-der-bbt-gruppe/",
+      "https://www.main-tauber-kreis.de/Das-Landratsamt/Aktuelles/Pressemitteilungen/Neues-Rechenzentrum-am-Caritas-Krankenhaus-feierlich-in-Betrieb-genommen.php?ModID=255&FID=2894.38316.1"
+    ],
+    "mergedFrom": [
+      "Bad Mergentheim Phase I",
+      "Bad Mergentheim Phase II"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Bad Vilbel",
+    "operator": "Vantage Data Centers",
+    "owner": "Digital Bridge",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Bad Vilbel",
+    "lat": 50.196385,
+    "lon": 8.73838184,
+    "mw": 160,
+    "plannedStart": null,
+    "sources": [
+      "https://www.openpetition.de/petition/online/rechenzentrumscampus-in-bad-vilbel-wachstum-mit-augenmass",
+      "https://www.fr.de/rhein-main/ein-leiserer-nachbar-93816734.html",
+      "https://www.fnp.de/lokales/wetteraukreis/bad-vilbel/zum-rechenzentrum-viele-fragen-93810708.html",
+      "https://web.archive.org/web/20251014123534/https://www.rzcampusbadvilbel.de/informationen/",
+      "https://wetteraukreis.bund.net/rechenzentren-in-der-wetterau/",
+      "https://landbote.info/rechenzentrum-2/"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Bebra Fischer Bau",
+    "operator": null,
+    "owner": "Fischer Bau",
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 50.98122686,
+    "lon": 9.7786372,
+    "mw": null,
+    "plannedStart": "2029-12-01",
+    "sources": [
+      "https://www.hna.de/lokales/rotenburg-bebra/bebra-ort46578/netzengpass-beim-strom-rechenzentrum-muss-10-bis-15-jahre-warten-94461004.html",
+      "https://www.hna.de/lokales/rotenburg-bebra/bebra-ort46578/buergermeister-knoche-nennt-wichtigstes-vorhaben-bis-jahresende-94425274.html",
+      "https://www.hna.de/lokales/rotenburg-bebra/bebra-ort46578/bebra-it-rechenzentrum-bau-projekt-plan-konzept-idee-investition-news-94362529.html",
+      "https://www.tellows.de/num/066229370"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Bedburg",
+    "operator": "Microsoft",
+    "owner": "Microsoft",
+    "ownerCountry": "United States",
+    "type": "Hyperscale",
+    "state": "Nordrhein-Westfalen",
+    "city": "Bedburg",
+    "lat": 50.99658712,
+    "lon": 6.54017257,
+    "mw": 173,
+    "plannedStart": null,
+    "sources": [
+      "https://www.bft-enviri.de/projekt/gewerbegebiet-beb61/",
+      "https://www.bund-nrw.de/themen/braunkohle/strukturwandel-im-revier/stoppt-den-flaechenfrass-im-rheinischen-revier/",
+      "https://www.rheinisches-revier.de/service/neuigkeiten/detail/spatenstich-fuer-microsoft-rechenzentrums-cluster-im-rheinischen-revier",
+      "https://www.wirtschaft.nrw/spatenstich-fuer-die-microsoft-rechenzentren-im-rheinischen-revier-nordrhein-westfalen-wird",
+      "https://table.media/ceo/grafik-des-tages/hier-baut-deutschland-an-den-themen-der-zukuft",
+      "https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/kuenstliche-intelligenz-strom-wasser-microsoft-100.html"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "BER01",
+    "operator": "maincubes",
+    "owner": "Maincubes",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Berlin",
+    "city": "Schmargendorf",
+    "lat": 52.47827992,
+    "lon": 13.30287639,
+    "mw": 9,
+    "plannedStart": "2025-01-01",
+    "sources": [
+      "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-18612.pdf",
+      "https://www.datacenter-insider.de/neues-co-location-rechenzentrum-in-berlin-kurz-vor-dem-start-a-63798388ec8c1e36aa230bc3a26ffa19/",
+      "https://zeitschrift-suburban.de/sys/index.php/suburban/article/view/1056/1586",
+      "https://www.datacenter-insider.de/maincubes-errichtet-rechenzentrum-in-berlin-a-2963f5e028defaebd9129588f0adff50/",
+      "https://www.datacentermap.com/germany/berlin/maincubes-ber01/specs/",
+      "https://www.datacentermap.com/germany/berlin/maincubes-ber01/"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "BER02",
+    "operator": "Maincubes",
+    "owner": "DTCP",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Brandenburg",
+    "city": "Nauen",
+    "lat": 52.5935,
+    "lon": 12.8929999,
+    "mw": 186,
+    "plannedStart": "2028-01-01",
+    "sources": [
+      "https://www.datacentermap.com/germany/berlin/maincubes-ber02/",
+      "https://www.maincubes.com/wp-content/uploads/2026/02/maincubes_factsheet_ber02_de.pdf",
+      "https://www.rbb24.de/wirtschaft/beitrag/2026/03/havelland-nauen-rechenzentrum-spatenstich-campus-umspannwerk-bau.html",
+      "https://www.datacenter-insider.de/maincubes-expandiert-200-mw-datacenter-campus-in-nauen-geplant-a-1034bc09b98c18439eeb899cfcb5396a/?cflt=rdt",
+      "https://zeitschrift-suburban.de/sys/index.php/suburban/article/view/1056/1586"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "BER1",
+    "operator": "Vantage Data Centers",
+    "owner": "Digital Bridge",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Brandenburg",
+    "city": "Ludwigsfelde",
+    "lat": 52.32082081,
+    "lon": 13.30103772,
+    "mw": 56,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacentermap.com/germany/berlin/vantage-ber1-berlin-i-campus/",
+      "https://www.50hertz.com/Portals/1/Dokumente/Medien/Pressemitteilungen/2025/20251117_Pressemitteilung_Netzanschl_Vantage.pdf",
+      "https://www.rbb24.de/wirtschaft/beitrag/2025/05/rechenzentren-brandenburg-strom-ausbau-stromnetz-.html",
+      "https://vantage-dc.com/data-center-locations/emea/berlin-i-germany/"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "BER1 Data Center (DATA CASTLE, Smart District Spandau)",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Berlin",
+    "city": "Berlin-Spandau",
+    "lat": 52.53713239,
+    "lon": 13.22578798,
+    "mw": 40,
+    "plannedStart": null,
+    "sources": [
+      "https://www.entwicklungsstadt.de/render-vision-macht-projekte-erlebbar-3d-visualisierungen-fuer-architektur-und-stadtvisionen/",
+      "https://pardok.parlament-berlin.de/portala/browse.tt.html",
+      "https://www.entwicklungsstadt.de/milliardenprojekt-in-spandau-steht-still-zukunft-des-gewerbecampus-in-grid-bleibt-ungewiss/",
+      "https://www.pressebox.de/pressemitteilung/data-center-group/neues-rechenzentrum-fr-die-hauptstadt-ber1-wird-im-smart-district-spandau-fr-weitere-kapazitten-sorgen/boxid/1183289",
+      "https://zeitschrift-suburban.de/sys/index.php/suburban/article/view/1056/1586",
+      "https://www.datacentermap.com/germany/berlin/datacastle-ber1/location/"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "BER2",
+    "operator": "Vantage Data Centers",
+    "owner": "Digital Bridge",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Brandenburg",
+    "city": "Mittenwalde",
+    "lat": 52.26416425,
+    "lon": 13.57308023,
+    "mw": 32,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacentermap.com/germany/berlin/vantage-ber2-berlin-ii-campus/specs/",
+      "https://vantage-dc.com/data-center-locations/emea/berlin-ii-germany/"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Bergheim",
+    "operator": "Microsoft",
+    "owner": "Microsoft",
+    "ownerCountry": "United States",
+    "type": "Hyperscale",
+    "state": "Nordrhein-Westfalen",
+    "city": "Bergheim",
+    "lat": 50.95849708,
+    "lon": 6.58979849,
+    "mw": 173,
+    "plannedStart": "2028-01-01",
+    "sources": [
+      "https://www.rheinisches-revier.de/service/neuigkeiten/detail/spatenstich-fuer-microsoft-rechenzentrums-cluster-im-rheinischen-revier",
+      "https://www.bund-nrw.de/themen/braunkohle/strukturwandel-im-revier/stoppt-den-flaechenfrass-im-rheinischen-revier/",
+      "https://www.rundschau-online.de/region/rhein-erft/elsdorf/elsdorf-microsoft-baut-weiteres-rechenzentrum-in-rhein-erft-2-1105971",
+      "https://www1.wdr.de/mediathek/audio/wdr5/wdr5-mittagsecho/audio-microsoft-baut-ki-rechenzentrum-in-nrw-100.html",
+      "https://www1.wdr.de/nrw/rheinland/bergheim-bedburg-elsdorf-microsoft-rechenzentrum-spatenstich-internet-ki-100.html",
+      "https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/kuenstliche-intelligenz-strom-wasser-microsoft-100.html"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Berlin 1",
+    "operator": "NorthC",
+    "owner": "Antin Infrastructure Partners",
+    "ownerCountry": "France",
+    "type": "Co-Location",
+    "state": "Berlin",
+    "city": "Berlin",
+    "lat": 52.5317087,
+    "lon": 13.497792,
+    "mw": 7,
+    "plannedStart": "2027-06-01",
+    "sources": [
+      "https://www.northcdatacenters.com/de/northc-datacenters/berlin-1/"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Berlin 1 & 2",
+    "operator": "Colt",
+    "owner": "Colt",
+    "ownerCountry": "United Kingdom",
+    "type": "Co-Location",
+    "state": "Berlin",
+    "city": "Herzberge",
+    "lat": 52.52392538,
+    "lon": 13.52883837,
+    "mw": 54,
+    "plannedStart": "2028-10-01",
+    "sources": [
+      "https://www.coltdatacentres.net/de-DE/press-releases/data-centres/2025/04/german-expansion",
+      "https://www.datacenter-insider.de/colt-dcs-verdreifacht-sich-vier-neue-hyperscaler-rechenzentren-a-1ed8dc0e1454b7a37d1636bfc0110520/",
+      "https://www.coltdatacentres.net/fr-FR/our-locations/data-centre-locations-europe/berlin-1-and-2"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Berlin 1 Datacenter",
+    "operator": null,
+    "owner": "NTT",
+    "ownerCountry": "Japan",
+    "type": "Co-Location",
+    "state": "Berlin",
+    "city": "Berlin-Spandau",
+    "lat": 52.53839624,
+    "lon": 13.23772701,
+    "mw": 17.8,
+    "plannedStart": null,
+    "sources": [
+      "https://services.global.ntt/de-de/services-und-produkte/global-data-centers/globale-standorte/emea/berlin-1-data-center",
+      "https://www.datacentermap.com/germany/berlin/e-shelter-berlin/",
+      "https://www.bls-energieplan.de/news/das-neue-gartenfeld-daten-werden-zu-warme",
+      "https://www.gasag-solution.de/referenzen/gartenfeld/",
+      "https://zeitschrift-suburban.de/sys/index.php/suburban/article/view/1056/1586"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Berlin 3",
+    "operator": "NTT Data",
+    "owner": "NTT",
+    "ownerCountry": "Japan",
+    "type": "Co-Location",
+    "state": "Brandenburg",
+    "city": "Brieselang",
+    "lat": 52.59645986,
+    "lon": 12.9733279,
+    "mw": 96,
+    "plannedStart": null,
+    "sources": [
+      "https://www.gdc-im-dialog.de/berlin/berlin-3-data-center/default.aspx",
+      "https://www.gemeindebrieselang.de/Aktuelles/Verzoegerung-Baubeginn-fuer-Rechenzentrum-erst-Ende-2027-geplant.html",
+      "https://baxtel.com/data-center/ntt-berlin-3-brieselang",
+      "https://www.datacentermap.com/germany/berlin/ntt-berlin-3/",
+      "https://zeitschrift-suburban.de/sys/index.php/suburban/article/view/1056/1586"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Berlin Lichtenberg Telekom",
+    "operator": "Deutsche Telekom",
+    "owner": "Deutsche Telekom",
+    "ownerCountry": "Germany",
+    "type": "Enterprise",
+    "state": null,
+    "city": "Berlin",
+    "lat": 52.51046,
+    "lon": 13.4902,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenter-insider.de/telekom-deutschland-gmbh-c-290338/",
+      "https://www.berlin.de/ba-lichtenberg/aktuelles/pressemitteilungen/2026/pressemitteilung.1693413.php"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Berlin-Ragow",
+    "operator": null,
+    "owner": "Yondr",
+    "ownerCountry": "United Kingdom",
+    "type": "Hyperscale",
+    "state": "Brandenburg",
+    "city": "Mittenwalde",
+    "lat": 52.2913672,
+    "lon": 13.55371215,
+    "mw": 42,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacentermap.com/germany/berlin/yondr-berlin-ragow/",
+      "https://www.datacenterdynamics.com/en/news/yondr-plans-42mw-campus-in-berlin-germany/"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "BEW Berliner Energie und Wärme GmbH Rummelsberg",
+    "operator": null,
+    "owner": "BEW Berliner Energie und Wärme GmbH",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Berlin",
+    "city": "Rummelsberg",
+    "lat": 52.48840999,
+    "lon": 13.49640945,
+    "mw": 40,
+    "plannedStart": "2030-01-01",
+    "sources": [
+      "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-21924.pdf",
+      "https://karlshorst.de/2025/01/eine-muellverbrennung-durch-die-hintertuer/",
+      "https://www.businesslocationcenter.de/infothek/leistungsprofil-der-blc-partner/infrastruktur/bew-berliner-energie-und-waerme-gmbh",
+      "https://de.linkedin.com/posts/axel-pinkert_digitalisierung-mit-substanz-unsere-neuen-activity-7338621609848528896-j4fU"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Bischofsheim",
+    "operator": null,
+    "owner": "Yondr",
+    "ownerCountry": "United Kingdom",
+    "type": "Hyperscale",
+    "state": "Hessen",
+    "city": "Bischofsheim",
+    "lat": 49.99039826,
+    "lon": 8.335899,
+    "mw": 40,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenter-insider.de/yondr-nimmt-20-megawatt-rechenzentrum-bei-frankfurt-in-betrieb-a-1bd7792b5526937374a74d67d19df77c/",
+      "https://www.datacentermap.com/germany/frankfurt/yondr-frankfurt/",
+      "https://www.hardwarewartung.com/yondr-group-nimmt-neues-40-mw-rechenzentrum-bei-frankfurt-in-betrieb/"
+    ],
+    "mergedFrom": [
+      "Bischofsheim - Phase 1",
+      "Bischofsheim - Phase 2"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Bitterfeld Blue Future Technologiegebiet",
+    "operator": null,
+    "owner": "FAB Gesellschaft für Gebietsentwicklung und Infrastrukturdienstleistungen mbH",
+    "ownerCountry": "Germany",
+    "type": "Enterprise",
+    "state": null,
+    "city": "Raguhn-Jeßnitz",
+    "lat": 51.73129296,
+    "lon": 12.23327071,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.mz.de/lokal/bitterfeld/millionen-investition-an-der-b-184-rechenzentrum-der-superlative-in-raguhn-jessnitz-geplant-4034813",
+      "https://www.golem.de/news/marke-in-sachsen-anhalt-dorf-fuerchtet-sich-vor-hyperscaler-rechenzentrum-2504-195716.html",
+      "https://www.golem.de/news/mitteldeutsche-region-netzkapazitaet-koennte-ki-rechenzentrumsbau-ausbremsen-2506-197423.html",
+      "https://www.mz.de/lokal/bitterfeld/mega-projekt-im-gegenwind-einwohner-sagen-nein-zu-hyperscale-rechenzentrum-in-raguhn-jessnitz-4038475",
+      "https://dserver.bundestag.de/btd/21/049/2104910.pdf"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Blue Future Technologiegebiet",
+    "operator": null,
+    "owner": "FAB Gesellschaft für die Gebietsentwicklung",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Thüringen",
+    "city": "Eisenach",
+    "lat": 51.0025907,
+    "lon": 10.37242291,
+    "mw": 300,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenter-insider.de/flaeche-fuer-hyperscale-rechenzentrum-in-eisenach-a-6b0bf5a8b6f5c791c8db16cc49c0da98/",
+      "https://eisenacher-aufbruch.de/wordpress/rechenzentrum-in-stockhausen-nein-danke/",
+      "https://www.mdr.de/nachrichten/thueringen/west-thueringen/wartburgkreis/stopp-stadtrat-abstimmung-eisenach-,rechenzentrum-stockhausen-100.html",
+      "https://web.archive.org/web/20260606071823/https://eisenacher-aufbruch.de/wordpress/rechenzentrum-in-stockhausen-nein-danke/"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Blue Future Technologiegebiet Böhlen-Großdeuben",
+    "operator": null,
+    "owner": "Blue Future GmbH",
+    "ownerCountry": "Germany",
+    "type": null,
+    "state": null,
+    "city": "Böhlen",
+    "lat": 51.22230456,
+    "lon": 12.3663526,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.l-iz.de/politik/region/2026/10/geplantes-rechenzentrum-bei-rackwitz-lauter-offene-fragen-zu-netzanschluss-abwaerme-laerm-673470",
+      "https://www.lvz.de/lokales/leipzig-lk/borna/boehlen-plaene-fuer-riesiges-rechenzentrum-zwischen-grossdeuben-und-zwenkauer-see-KT3E3OUA5BCLLLO4ABBWLSNRUM.html",
+      "https://www.facebook.com/lvz.kreisleipzig/posts/im-leipziger-s%C3%BCdraum-soll-ein-riesiges-rechenzentrum-entstehen-blue-future-soll-/1312231477241376/",
+      "https://www.datacenter-insider.de/boehlen-hier-soll-ein-millarden-datacenter-entstehen-a-b51fb31876596246777c24ea4df2b5ad/"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Blue Swan",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 50.05692739,
+    "lon": 10.1651151,
+    "mw": 220,
+    "plannedStart": null,
+    "sources": [
+      "https://www.stmwi.bayern.de/presse/pressemeldungen/93-2026/",
+      "https://www.radiogong.com/schweinfurt-ki-giga-factory-nimmt-form-an-267606/",
+      "https://de.wikipedia.org/wiki/Blue_Swan"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Bluestar Datacenter",
+    "operator": null,
+    "owner": "PREA Group GmbH",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Berlin",
+    "city": "Berlin",
+    "lat": 52.53155131,
+    "lon": 13.50987264,
+    "mw": 100,
+    "plannedStart": "2028-01-01",
+    "sources": [
+      "http://www.deal-magazin.com/news/145876/PREA-startet-Bieterverfahren-fuer-100-MW-Rechenzentrumsprojekt#:~:text=-%20Das%20Grundst%C3%BCck%20wird%20%E2%80%9EReady-to-Build%E2%80%9C%20mit%20einer,Stromversorgung%20f%C3%BCr%20100%20MW%20ab%202027%20%C3%BCbergeben",
+      "https://www.berliner-zeitung.de/article/55-millionen-euro-fuenf-jahre-stillstand-bau-fuer-berlins-groesstes-ki-rechenzentrum-beginnt-10004649",
+      "https://www.entwicklungsstadt.de/vom-bundesgrundstueck-zum-rechenzentrum-der-aktuelle-stand-am-pyramidenring/",
+      "https://www.datacentermap.com/germany/berlin/bluestar-datacentre/specs/",
+      "https://www.youtube.com/watch?v=Bptz8AZ5DaI"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Böblingen",
+    "operator": "AtlasEdge",
+    "owner": "DigitalBridge",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Baden-Württemberg",
+    "city": "Böblingen",
+    "lat": 48.67711826,
+    "lon": 8.96723348,
+    "mw": 20,
+    "plannedStart": "2025-01-01",
+    "sources": [
+      "https://www.datacenter-insider.de/atlas-edge-baut-carrier-neutrales-datacenter-in-stuttgart-a-4070ec62d1cc588d8eab2294601d02f7/",
+      "https://www.datacenter-insider.de/atlas-edge-nimmt-str001-bei-stuttgart-in-betrieb-a-101a2ee00a6544ae4e974ef710da7afa/"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Brake",
+    "operator": "YEXIO",
+    "owner": "Palladio Partners",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Niedersachsen",
+    "city": "Brake",
+    "lat": 53.3373687,
+    "lon": 8.46161381,
+    "mw": 2,
+    "plannedStart": "2027-01-01",
+    "sources": [
+      "https://www.nwzonline.de/wesermarsch/nachhaltiges-rechenzentrum-hochtief-investiert-millionen-in-brake-bis-2027_a_4,1,4155056541.html",
+      "https://www.datacentermap.com/germany/bremen/yexio-brake/"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Büddenstedt",
+    "operator": null,
+    "owner": "Ignis Energy Germany GmbH",
+    "ownerCountry": "Spain",
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 52.17409742,
+    "lon": 11.00159534,
+    "mw": 170,
+    "plannedStart": null,
+    "sources": [
+      "https://helmstedter-sonntag.de/2026/03/03/widerstand-zum-bueddenstedter-energieprojekt/",
+      "https://www.news38.de/helmstedt/article300680790/kreis-helmstedt-bueddenstedt-ki-rechenzentrum-solarpark-sorgt.html",
+      "https://www.braunschweiger-zeitung.de/niedersachsen/helmstedt/article413774703/solarpark-windkraft-und-rechenzentrum-fuer-bueddenstedt-wie-es-um-die-grossprojekte-steht.html"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Busdorf",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Schleswig-Holstein",
+    "city": "Busdorf",
+    "lat": 54.48285828,
+    "lon": 9.54275038,
+    "mw": 200,
+    "plannedStart": "2029-01-01",
+    "sources": [
+      "https://www.ndr.de/nachrichten/schleswig-holstein/rechenzentren-boom-in-sh-was-bedeutet-fuer-anwohner,rechenzentren-108.html",
+      "https://www.ndr.de/nachrichten/schleswig-holstein/rechenzentren-in-nordfriesland-das-planen-die-investoren,rechenzentrum-langenhorn-100.html",
+      "https://www.haddeby.sitzung-online.de/public/to010?SILFDNR=345&refresh=false",
+      "https://www.haddeby.sitzung-online.de/public/vo020?VOLFDNR=1507&refresh=false&TOLFDNR=5397",
+      "https://www.bund-sh.de/publikationen/detail/publication/rechenzentren-raumvertraeglich-oekologisch-verantwortbar-und-standortgerecht/"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Campus Hanau (Großauheim)",
+    "operator": "Data4",
+    "owner": "Data4",
+    "ownerCountry": "France",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Hanau",
+    "lat": 50.09562904,
+    "lon": 8.96338752,
+    "mw": 180,
+    "plannedStart": null,
+    "sources": [
+      "https://www.hessenschau.de/wirtschaft/data4-legt-grundstein-in-hanau-entsteht-ein-mega-rechenzentrum-v2,grundsteinlegung-rechenzentrum-campus-hanau-100.html"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Campus in Höchst",
+    "operator": null,
+    "owner": "CloudHQ LLC",
+    "ownerCountry": "United States",
+    "type": "Hyperscale",
+    "state": "Hessen",
+    "city": "Höchst",
+    "lat": 50.0912,
+    "lon": 8.5346,
+    "mw": 276,
+    "plannedStart": "2027-12-31",
+    "sources": [
+      "https://www.entwicklungsstadt.de/bau-des-cloud-hq-rechenzentrums-in-frankfurt-hoechst-startet-2026/",
+      "https://www.datacenter-insider.de/cloudhq-plant-baustart-2026-fuer-campus-in-frankfurt-hoechst-a-f16919dcc0835a3c61579e103f3215d0/",
+      "https://www.op-online.de/offenbach/offenbach-cloud-hq-an-rowentastrasse-geplant-neues-datenzentrum-in-93892276.html"
+    ],
+    "mergedFrom": [
+      "Campus in Höchst",
+      "FRA03"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Campus Mehrum",
+    "operator": "Telis Energie",
+    "owner": "Carlyle Group",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Niedersachsen",
+    "city": "Mehrum",
+    "lat": 52.31679798,
+    "lon": 10.09576679,
+    "mw": 500,
+    "plannedStart": "2030-01-01",
+    "sources": [
+      "https://www.heise.de/news/US-Investor-plant-grosses-Rechenzentrum-in-Niedersachsen-11216481.html",
+      "https://www.computerbase.de/news/wirtschaft/milliardenprojekt-grosses-rechenzentrum-in-niedersachsen-geplant.96594/",
+      "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/landkreis-peine-unternehmen-will-grosses-rechenzentrum-bauen,aktuellbraunschweig-2272.html",
+      "https://www.datacenterdynamics.com/en/news/telis-energie-deutschland-plans-500mw-data-center-in-lower-saxony-germany/"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "CyrusOne FRA5 - Frankfurt",
+    "operator": null,
+    "owner": "CyrusOne Data Centers",
+    "ownerCountry": null,
+    "type": null,
+    "state": "Hessen",
+    "city": "Hanau",
+    "lat": 50.12878608,
+    "lon": 8.57661833,
+    "mw": 54,
+    "plannedStart": null,
+    "sources": [
+      "https://www.cyrusone.com/data-centers/emea/frankfurt-germany-fra5",
+      "https://www.datacentermap.com/germany/frankfurt/cyrusone-fra5/"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Datacenter Leck",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Schleswig-Holstein",
+    "city": "Leck",
+    "lat": 54.78589241,
+    "lon": 8.95752019,
+    "mw": 25,
+    "plannedStart": null,
+    "sources": [
+      "https://wfg-nf.de/gewerbeflaechen/gewerbegebiet-green-business-park-guenstige-energie/",
+      "https://www.shz.de/lokales/niebuell-leck/artikel/millionen-fuer-naturschutz-so-ist-der-stand-beim-datacenter-leck-43842883",
+      "https://www.ndr.de/nachrichten/schleswig-holstein/rechenzentren-boom-in-sh-was-bedeutet-fuer-anwohner,rechenzentren-108.html",
+      "https://www.heuer-dialog.de/news/1000057472/neue-rechenzentren-braucht-das-land",
+      "https://www.bund-sh.de/publikationen/detail/publication/rechenzentren-raumvertraeglich-oekologisch-verantwortbar-und-standortgerecht/"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "DataHall Halle (Saale)",
+    "operator": null,
+    "owner": "Datahall GmbH",
+    "ownerCountry": null,
+    "type": null,
+    "state": "Sachsen-Anhalt",
+    "city": "Halle (Saale)",
+    "lat": 51.46113622,
+    "lon": 11.99090816,
+    "mw": 40,
+    "plannedStart": "2027-06-01",
+    "sources": [
+      "https://www.datacenterdynamics.com/en/news/germanys-datahall-plans-data-center-outside-leipzig/",
+      "https://www.datacenter-insider.de/datahall-plant-innovatives-energie-optimiertes-rechenzentrum-in-halle-a-0338de0998c5562544ef0ce798329506/",
+      "https://datahall.de/",
+      "https://dserver.bundestag.de/btd/21/049/2104910.pdf"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "dataR",
+    "operator": "dataR GmbH",
+    "owner": "X-Ion GmbH",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Schleswig-Holstein",
+    "city": "Rellingen",
+    "lat": 53.63513694,
+    "lon": 9.87248008,
+    "mw": 6,
+    "plannedStart": "2026-06-01",
+    "sources": [
+      "https://www.datacenter-insider.de/datar-bei-hamburg-steht-kurz-vor-dem-start-a-e2609ea7e64cdac3a1399a0e46fb9fa3/",
+      "https://www.ndr.de/nachrichten/schleswig-holstein/pinneberg_segeberg_stormarn/rechenzentrum-rellingen-ab-sommer-einsatzbereit,regionnorderstedtnews-1194.html",
+      "https://www.immobilienmanager.de/pbb-finanziert-rechenzentrum-bei-hamburg-12062026",
+      "https://www.shz.de/lokales/pinneberg-schenefeld/artikel/win-win-im-kreis-pinneberg-rechenzentrum-heizt-neue-schule-50504126"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "DC-SH Green Data Campus",
+    "operator": null,
+    "owner": "Energy Solution Wacken GmbH",
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 54.05790611,
+    "lon": 9.47898448,
+    "mw": 17.6,
+    "plannedStart": null,
+    "sources": [
+      "https://www.amt-schenefeld.sitzung-online.de/public/to020?TOLFDNR=1005021",
+      "https://www.amt-schenefeld.sitzung-online.de/public/vo020?VOLFDNR=1000621&refresh=false&TOLFDNR=1005124",
+      "https://dc-sh.eu/"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Demmin Data Center",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Mecklenburg-Vorpommern",
+    "city": "Demmin",
+    "lat": 53.90787473,
+    "lon": 13.07380568,
+    "mw": 300,
+    "plannedStart": "2030-01-01",
+    "sources": [
+      "https://www.berliner-zeitung.de/article/milliarden-jackpot-fuer-demmin-wird-die-stadt-zum-ki-hotspot-im-nordosten-10078054",
+      "https://www.datacentermap.com/germany/demmin/demmin-data-center/",
+      "https://www.nordkurier.de/regional/demmin/neue-jobs-fuer-demmin-milliarden-investition-in-datencenter-geplant-4477446",
+      "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/demmin-rechenzentrum-fuer-kuenstliche-intelligenz-in-planung,mvregioneubrandenburg-3462.html",
+      "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/doch-kein-rechenzentrum-in-demmin,mvregioneubrandenburg-4308.html",
+      "https://www.ostsee-zeitung.de/lokales/mecklenburgische-seenplatte/traum-vom-ki-rechenzentrum-in-mv-ist-endgueltig-geplatzt-RMRF4Y2AAVCIHANOAE26JZNXM4.html"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Dietzenbach",
+    "operator": "Google",
+    "owner": "Google",
+    "ownerCountry": "United States",
+    "type": "Hyperscale",
+    "state": "Hessen",
+    "city": "Dietzenbach",
+    "lat": 50.0201638,
+    "lon": 8.79598976,
+    "mw": null,
+    "plannedStart": "2029-01-01",
+    "sources": [
+      "https://www.op-online.de/region/dietzenbach/google-investiert-in-rechenzentrum-dietzenbach-und-schafft-jobs-94036653.html",
+      "https://www.hessenschau.de/tv-sendung/google-baut-neues-rechenzentrum-in-dietzenbach,video-217370.html",
+      "https://www.dietzenbach.de/index.php?ModID=255&FID=3651.28294.1&object=tx%2C3651.6",
+      "https://table.media/ceo/grafik-des-tages/hier-baut-deutschland-an-den-themen-der-zukuft"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Digital Park Fechenheim",
+    "operator": "Digital Realty",
+    "owner": "Digital Realty Trust",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Frankfurt-Fechenheim",
+    "lat": 50.12433602,
+    "lon": 8.74887678,
+    "mw": 200,
+    "plannedStart": "2030-01-01",
+    "sources": [
+      "https://www.datacenter-insider.de/das-erste-denkmalgeschuetzte-grossrechenzentrum-a-908c3e27a44eaade90e5b526205b1303/",
+      "https://www.entwicklungsstadt.de/rechenzentren-auf-historischem-gelaende-baufortschritt-im-digitalpark-fechenheim/"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Dorfen",
+    "operator": "YEXIO",
+    "owner": "Palladio Partners",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Bayern",
+    "city": "Dorfen",
+    "lat": 48.2597625,
+    "lon": 12.15723301,
+    "mw": 2,
+    "plannedStart": "2027-01-01",
+    "sources": [
+      "https://www.datacenter-insider.de/spatenstich-in-dorfen-hier-entsteht-das-dritte-yexio-rechenzentrum-a-82b1b0f4b2ba0b4b1a763ff913e784e7/?cflt=rdt",
+      "https://www.datacenter-insider.de/yexio-rechenzentrum-entsteht-in-dorfen-bei-muenchen-a-84ea1a922c090a4ac2e6f0775b26733a/?cflt=rel",
+      "https://www.dorfen.de/mitteilung/Spatenstich-YEXIO-Rechenzentrum-article3506",
+      "https://www.datacentermap.com/germany/munich/yexio-dorfen/"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Dummerstorf",
+    "operator": "Schwarz Digits, STACKIT",
+    "owner": "Freo Group",
+    "ownerCountry": "Germany",
+    "type": "Hyperscale",
+    "state": "Mecklenburg-Vorpommern",
+    "city": "Dummerstorf",
+    "lat": 54.01754534,
+    "lon": 12.22256665,
+    "mw": 240,
+    "plannedStart": null,
+    "sources": [
+      "https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/schwarz-digits-bau-rechenzentrum-100.html",
+      "https://www.welt.de/regionales/mecklenburg-vorpommern/article6abceeaa9475b88d647ad8f9/dummerstorf-goes-digital-milliarden-fuer-mega-rechenzentrum.html",
+      "https://table.media/ceo/news/deutschlands-rechenzentren-leistung-lage-internationaler-vergleich",
+      "https://www.iz.de/projekte/news/-freo-verfolgt-grosse-ki-plaene-an-der-ostsee-2000034273",
+      "https://www.nordkurier.de/regional/mecklenburg-vorpommern/gigantisches-rechenzentrum-in-mv-milliarden-investition-kurz-vor-der-wahl-4792221",
+      "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock/dummerstorf-eines-der-weltweit-groessten-rechenzentren-geplant,mvregiorostock-1176.html"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "EdgeconneX FRA01",
+    "operator": "EdgeconneX",
+    "owner": "EdgeconneX",
+    "ownerCountry": "United States",
+    "type": null,
+    "state": null,
+    "city": "Dietzenbach",
+    "lat": 50.02421735,
+    "lon": 8.80749023,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacentermap.com/germany/frankfurt/edgeconnex-frankfurt-edcfra01/",
+      "https://www.datacenters.com/edgeconnex-fra01-frankfurt",
+      "https://ttsp-hwp.de/news/der-anfang-ist-gemacht-symbolischer-spatenstich-fuer-rz-in-dietzenbach/",
+      "https://www.edgeconnex.com/locations/emea/frankfurt-germany/",
+      "https://www.op-online.de/region/dietzenbach/dietzenbach-baugenehmigung-fuer-rechenzentrum-von-edge-connex-liegt-vor-92324628.html",
+      "https://www.instagram.com/p/DSzmPR-kg2e/),"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "EdgeConneX Heusenstamm",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Hessen",
+    "city": "Heusenstamm",
+    "lat": 50.06140735,
+    "lon": 8.79929773,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenter-insider.de/zwei-neue-rechenzentren-entstehen-in-heusenstamm-a-296991459bd1bf41b682a66f36281cb0/"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "EdgeConneX Maintal-Dörnigheim",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Hessen",
+    "city": "Maintal-Dörnigheim",
+    "lat": 50.13400509,
+    "lon": 8.86164093,
+    "mw": 170,
+    "plannedStart": "2027-01-01",
+    "sources": [
+      "https://www.op-online.de/region/main-kinzig-kreis/maintal/widerstand-gegen-gaskraftwerk-in-maintal-doernigheim-waechst-94196930.html",
+      "https://www.merkur.de/welt/energiehunger-der-ki-streit-um-rechenzentrum-mit-gaskraftwerk-in-maintal-94329211.html",
+      "https://www.hanauer.de/region/maintal/stadt-maintal-bekommt-zwei-rechenzentren-93980457.html",
+      "https://www.hessenschau.de/wirtschaft/milliardenprojekt-auf-eis-proteste-stoppen-rechenzentrum-in-maintal-v1,maintal-rechenzentrum-gestoppt-100.html",
+      "https://www.fnp.de/lokales/main-taunus/hattersheim-ort87439/ionos-stoppt-bau-in-hattersheim-wegen-klage-gegen-bebauungsplan-94148163.html",
+      "https://www.zdfheute.de/wirtschaft/rechenzentrum-maintal-birstein-protest-gaskraftwerk-100.html"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Elsdorf",
+    "operator": "Microsoft",
+    "owner": "Microsoft",
+    "ownerCountry": "United States",
+    "type": "Hyperscale",
+    "state": "Nordrhein-Westfalen",
+    "city": "Elsdorf",
+    "lat": 50.89671958,
+    "lon": 6.6408333,
+    "mw": 173,
+    "plannedStart": null,
+    "sources": [
+      "https://www.heise.de/news/Deutsches-Riesen-Rechenzentrum-von-Microsoft-Azure-kann-520-Megawatt-verheizen-11216718.html",
+      "https://www.elsdorf.de/rathaus-service/verwaltung/aktuell/2419/microsoft-siedelt-sich-in-elsdorf-an",
+      "https://www1.wdr.de/nachrichten/rheinland/bergheim-bedburg-elsdorf-microsoft-rechenzentrum-spatenstich-internet-ki-100.html",
+      "https://www.elsdorf.de/rathaus-service/verwaltung/aktuell/1973/bergheim-bedburg-und-elsdorf-holen-weltkonzern-microsoft-ins-rheinische-revier",
+      "https://www.rundschau-online.de/region/rhein-erft/elsdorf/elsdorf-microsoft-baut-weiteres-rechenzentrum-in-rhein-erft-2-1105971",
+      "https://www.wirtschaft.nrw/spatenstich-fuer-die-microsoft-rechenzentren-im-rheinischen-revier-nordrhein-westfalen-wird"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "EnBW Neckarwestheim",
+    "operator": null,
+    "owner": "EnBW",
+    "ownerCountry": null,
+    "type": null,
+    "state": "Baden-Württemberg",
+    "city": null,
+    "lat": 49.04265603,
+    "lon": 9.17854462,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.it-journal.de/220687-enbw-wirbt-fuer-ki-rechenzentrum-an-frueherem-akw-standort.html",
+      "https://www.datacenter-insider.de/aus-ex-akw-wird-ki-gigarechenzentrum-was-steckt-hinter-der-aussage-von-enbw-a-12b8c06c96e69079130b95340a92754e/",
+      "https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/ki-statt-kernkraft-rechenzentrum-auf-gelaende-akw-neckarwestheim-geplant-100.html",
+      "https://www.enbw.com/landingpages/neckarwestheim/rechenzentrum/"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Energiecampus Köthen",
+    "operator": null,
+    "owner": "Wimex GmbH",
+    "ownerCountry": null,
+    "type": null,
+    "state": "Sachsen-Anhalt",
+    "city": "Köthen (Anhalt)",
+    "lat": 51.723,
+    "lon": 11.957,
+    "mw": 350,
+    "plannedStart": null,
+    "sources": [
+      "https://dserver.bundestag.de/btd/21/049/2104910.pdf",
+      "https://www.mz.de/lokal/koethen/rechenzentrum-mit-batteriespeicher-auf-flugplatz-in-kothen-warum-wimex-die-offentlichkeit-einbezieht-4284659",
+      "https://www.datacenter-insider.de/wimex-sucht-in-koethen-frueh-das-gespraech-vor-dem-bebauungsplan-a-814421a810d441906237300ce74ab99a/",
+      "https://padoka.landtag.sachsen-anhalt.de/files/drs/wp8/drs/d7249dak.pdf"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Engrida",
+    "operator": null,
+    "owner": "Wirth Gruppe",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Baden-Württemberg",
+    "city": "Philippsburg",
+    "lat": 49.22551595,
+    "lon": 8.47041257,
+    "mw": 700,
+    "plannedStart": null,
+    "sources": [
+      "https://www.energate-messenger.de/news/263093/philippsburg-wird-standort-fuer-rechenzentrum",
+      "https://www.swr.de/swraktuell/baden-wuerttemberg/karlsruhe/hyperscale-rechenzentrum-in-philippsburg-geplant-100.html"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Fab/ Blue Future Data Center",
+    "operator": null,
+    "owner": "FAB Gesellschaft für Gebietsentwicklung und Infrastrukturdienstleistungen mbH",
+    "ownerCountry": "Germany",
+    "type": null,
+    "state": null,
+    "city": "Bad Lauchstädt",
+    "lat": 51.40962184,
+    "lon": 11.89342839,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenter-insider.de/entsteht-in-bad-lauchstaedt-ein-datacenter-a-5fc396bdab86274766ca112a3bd66de4/",
+      "https://dserver.bundestag.de/btd/21/049/2104910.pdf",
+      "https://www.mz.de/lokal/merseburg/neues-rechenzentrum-bei-milzau-geplant-millionen-angebot-sorgt-fur-wirbel-4095224"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Feldkirchen",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 48.14695317,
+    "lon": 11.74671864,
+    "mw": 25,
+    "plannedStart": null,
+    "sources": [
+      "https://buergerinfo-feldkirchen.digitalfabrix.de/vo0050.asp?__kvonr=8615&smcmode=32832",
+      "https://www.drweb.de/rechenzentrum-feldkirchen-25-megawatt/"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Finanzverwaltung NRW",
+    "operator": "Finanzverwaltung",
+    "owner": "Land NRW",
+    "ownerCountry": "Germany",
+    "type": "Government",
+    "state": "Nordrhein-Westfalen",
+    "city": "Kaarst",
+    "lat": 51.21015477,
+    "lon": 6.63108595,
+    "mw": null,
+    "plannedStart": "2026-01-01",
+    "sources": [
+      "https://www.finanzverwaltung.nrw.de/dienststellen/rechenzentrum-der-finanzverwaltung-nrw/finanzverwaltung-baut-neues-rechenzentrum",
+      "https://landmarken.de/de/projekte/rechenzentrum-finanzverwaltung-nrw"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "FR1",
+    "operator": "NorthC",
+    "owner": "Antin Infrastructure Partners",
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 50.09993042,
+    "lon": 8.58154148,
+    "mw": 5,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenter-insider.de/northc-startet-bau-von-frankfurt-1-mit-5-mw-it-last-a-82435fd555b86c9efc64a96025917713/",
+      "https://www.northcdatacenters.com/de/pressemitteilungen/northc-feiert-baubeginn-von-frankfurt-1/",
+      "https://www.northcdatacenters.com/de/frankfurt-1/"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "FR4",
+    "operator": "NTT DATA",
+    "owner": null,
+    "ownerCountry": "Japan",
+    "type": null,
+    "state": null,
+    "city": "Hattersheim",
+    "lat": 50.06223921,
+    "lon": 8.48382766,
+    "mw": 83,
+    "plannedStart": null,
+    "sources": [
+      "https://www.nttdata.com/de-de/services/global-data-centers/global-locations/emea/frankfurt-data-centers/frankfurt-4-data-center",
+      "https://services.global.ntt/de-de/services-and-products/global-data-centers/global-locations/emea/frankfurt-4-data-center",
+      "https://www.datacentermap.com/germany/frankfurt/e-shelter-frankfurt4/"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "FRA 1",
+    "operator": "noris Network AG",
+    "owner": "noris network AG",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Schwalbach (am Taunus)",
+    "lat": 50.16382934,
+    "lon": 8.53304125,
+    "mw": 25,
+    "plannedStart": "2027-09-01",
+    "sources": [
+      "https://www.noris.de/presse/ki-hub-entsteht-in-schwalbach-am-taunus-noris-network-baut-30-megawatt-rechenzentrum/",
+      "https://www.taunus-nachrichten.de/schwalbach/nachrichten/schwalbach/neubau-rekordtempo-wachsen-id216528.html",
+      "https://www.datacenter-insider.de/rechenzentrum-heizt-die-stadt-a-70a2d8b0b4a9744aeff8931f7bc1a935/",
+      "https://www.pressebox.de/pressemitteilung/noris-network-ag/noris-network-legt-grundstein-fr-frankfurter-rechenzentrum/boxid/1301023",
+      "https://www.datacentermap.com/germany/frankfurt/noris-network-fra1/specs/"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "FRA II",
+    "operator": null,
+    "owner": "Goodman",
+    "ownerCountry": "Australia",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Neu-Isenburg",
+    "lat": 50.04287748,
+    "lon": 8.68595915,
+    "mw": 54,
+    "plannedStart": "2026-01-01",
+    "sources": [
+      "https://de.goodman.com/unsere-immobilien/immobilien-zu-vermieten/fra-ii",
+      "https://www.datacenter-insider.de/goodman-baut-54-mw-campus-fra-2-in-neu-isenburg-a-c2358ca23bacc0ea0927cdebfe492f00/",
+      "https://www.op-online.de/region/neu-isenburg/88-tonnen-transformatoren-erreichen-die-goodmans-baustelle-94286899.html",
+      "https://www.lupp.de/richtfest-fuer-das-rechenzentrumsprojekt-fra02-substation-in-neu-isenburg"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "FRA01",
+    "operator": null,
+    "owner": "STACK Infrastructure",
+    "ownerCountry": "United States",
+    "type": "Hyperscale",
+    "state": "Hessen",
+    "city": "Liederbach am Taunus",
+    "lat": 50.11484397,
+    "lon": 8.50546024,
+    "mw": 96,
+    "plannedStart": null,
+    "sources": [
+      "https://www.connect-professional.de/datacenter-verkabelung/80-mw-hyperscale-rechenzentrum-campus-in-frankfurt-325743.html",
+      "https://rp-darmstadt.hessen.de/presse/genehmigungsverfahren-fuer-notstromdieselmotoranlagen-startet",
+      "https://www.fnp.de/lokales/main-taunus/liederbach-ort479745/liederbach-rechenzentrum-soll-kuerzer-aber-hoeher-werden-92659303.html"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "FRA01",
+    "operator": null,
+    "owner": "CloudHQ LLC",
+    "ownerCountry": "United States",
+    "type": "Hyperscale",
+    "state": "Hessen",
+    "city": "Offenbach am Main",
+    "lat": 50.10518888,
+    "lon": 8.79485977,
+    "mw": 56,
+    "plannedStart": "2026-01-01",
+    "sources": [
+      "https://www.op-online.de/offenbach/offenbach-cloud-hq-an-rowentastrasse-geplant-neues-datenzentrum-in-93892276.html",
+      "https://www.op-online.de/offenbach/offenbach-aendert-bebauungsplan-rechenzentren-an-muehlheimer-strasse-verboten-94324755.html",
+      "https://www.datacenter-insider.de/cloudhq-plant-sein-dritte-datacenter-in-offenbach-a-d5862f7e192504fbb70cd3f10f8170c1/"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "FRA1 – Frankfurt I Campus",
+    "operator": "Vantage Data Centers",
+    "owner": "DigitalBridge",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Offenbach am Main",
+    "lat": 50.10901962,
+    "lon": 8.74305408,
+    "mw": 56,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenters.com/vantage-frankfurt-i-campus-building-3",
+      "https://vantage-dc.com/fr/data-center-locations/emea/frankfurt-i-germany/"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "FRA11 and FRA12",
+    "operator": "EdgeConneX",
+    "owner": "EQT",
+    "ownerCountry": "Sweden",
+    "type": "Hyperscale",
+    "state": "Hessen",
+    "city": "Heusenstamm",
+    "lat": 50.06444887,
+    "lon": 8.80049726,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.op-online.de/region/heusenstamm/heusenstammer-stadtpolitiker-diskutieren-bebauungsplan-fuer-rechenzentren-93533027.html",
+      "https://www.datacentermap.com/germany/frankfurt/edgeconnex-heusenstamm-edcfra02/specs/",
+      "https://www.heusenstamm.de/de/leben-und-wohnen/bauen-und-wohnen/in-heusenstamm-wird-gebaut/item/5430/9242/campus-neubau-zweier-rechenzentren",
+      "https://www.datacenter-insider.de/zwei-neue-rechenzentren-entstehen-in-heusenstamm-a-296991459bd1bf41b682a66f36281cb0/",
+      "https://www.datacenterdynamics.com/en/news/edgeconnnex-proposes-data-center-campus-in-heusenstamm-germany/"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "FRA2 - Frankfurt II Campus",
+    "operator": "Vantage Data Centers",
+    "owner": "DigitalBridge",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Raunheim",
+    "lat": 50.01272217,
+    "lon": 8.4612461,
+    "mw": 56,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacentermap.com/germany/frankfurt/vantage-fra2-frankfurt-ii/",
+      "https://vantage-dc.com/fr/data-center-locations/emea/frankfurt-ii-germany/"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "FRA5",
+    "operator": "NTT DATA",
+    "owner": "NTT",
+    "ownerCountry": "Japan",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Hattersheim",
+    "lat": 50.06681516,
+    "lon": 8.47483258,
+    "mw": 34.4,
+    "plannedStart": "2028-10-01",
+    "sources": [
+      "https://www.fnp.de/lokales/main-taunus/hattersheim-ort87439/plan-ntt-startet-bau-in-hattersheim-trotz-laufender-klage-gegen-94120285.html",
+      "https://www.fnp.de/lokales/main-taunus/hattersheim-ort87439/ionos-stoppt-bau-in-hattersheim-wegen-klage-gegen-bebauungsplan-94148163.html",
+      "https://www.datacentermap.com/germany/frankfurt/gdc-frankfurt-5-campus/",
+      "https://www.verlag-dreisbach.de/home/hattersheimer-stadtanzeiger/hattersheim/kontroverser-dialog-bebauungsplan-n116-id30956.html",
+      "https://www.gdc-im-dialog.de/frankfurt-5/frankfurt-5-data-center-in-hattersheim/default.aspx",
+      "https://www.verlag-dreisbach.de/home/hattersheimer-stadtanzeiger/hattersheim/stadtverordnetenversammlung-stimmt-fuer-bau-weiterer-rechenz-id30998.h"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "FRA6",
+    "operator": "NTT DATA",
+    "owner": "NTT",
+    "ownerCountry": "Japan",
+    "type": "Co-Location",
+    "state": "Rheinland-Pfalz",
+    "city": "Nierstein",
+    "lat": 49.84710208,
+    "lon": 8.29185004,
+    "mw": 480,
+    "plannedStart": "2029-01-01",
+    "sources": [
+      "https://www.datacentermap.com/germany/frankfurt/ntt-rhein-selz-park/specs/",
+      "https://fragdenstaat.de/anfrage/nierstein-rechenzentrum-ntt-frankfurt-6/",
+      "https://rheinselzpark.de/",
+      "https://www.gdc-im-dialog.de/frankfurt6/frankfurt-6-data-center/default.aspx",
+      "https://ee-hub.de/branchenwissen/dpa-meldungen/rechenzentrum-projekt-in-nierstein-nimmt-naechsten-schritt-e6164796dcd7d584201b12f3b87eb468",
+      "https://www.swr.de/swraktuell/rheinland-pfalz/mainz/neue-details-zum-geplanten-rechenzentrum-im-niersteiner-rhein-selz-park-100.html"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "FRA7",
+    "operator": null,
+    "owner": "firstcolo GmbH",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Rosbach",
+    "lat": 50.29497449,
+    "lon": 8.70025497,
+    "mw": 24,
+    "plannedStart": "2027-01-01",
+    "sources": [
+      "https://www.instagram.com/p/DZczogujc3g/",
+      "https://live.deutsche-boerse.com/nachrichten/GNW-News-250-Mio-Euro-fuer-KI-Infrastruktur-firstcolo-startet-Bau-des-Rechenzentrums-FRA7-in-Hessen-88f58ba1-80ab-48f4-b7d1-9c96e3e3e778",
+      "https://www.datacentermap.com/germany/frankfurt/firstcolo-data-center-rosbach/",
+      "https://firstcolo.net/standorte/ai-ready-rechenzentrum-rosbach/",
+      "https://www.datacenter-insider.de/gruenes-licht-fuer-drittes-firstcolo-rechenzentrum-in-rhein-main-a-f1ded510b9cb09756b13fb3a3054c1f4/"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "FRA7",
+    "operator": "CyrusOne",
+    "owner": "KKR",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Griesheim",
+    "lat": 50.09238106,
+    "lon": 8.57943829,
+    "mw": 81,
+    "plannedStart": "2026-08-01",
+    "sources": [
+      "https://www.astron.biz/de/ueber-uns/aktuelles/wachstum-braucht-verstaerkung-1-1.html",
+      "https://www.immobilienmanager.de/erster-spatenstich-fuer-rechenzentrum-cyrus-one-fra7-19072024",
+      "https://www.journal-frankfurt.de/journal_news/politik-10/Rechenzentren-in-Frankfurt-Wachsende-Serverlandschaft-belastet-Strominfrastruktur-45735.html",
+      "https://www.cyrusone.com/data-centers/emea/frankfurt-germany-fra7"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Frank Cube",
+    "operator": null,
+    "owner": "Argaman Group",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Birstein",
+    "lat": 50.36189233,
+    "lon": 9.30868315,
+    "mw": 270,
+    "plannedStart": "2028-01-01",
+    "sources": [
+      "https://web.archive.org/web/20251214025342/https://www.birstein.de/seite/de/cns861a532b142c702d/0:175:649:788/-/Im_obersten_Gruennel_Birstein_-Gewerbegebiet.html",
+      "https://www.datacenter-insider.de/gruenes-licht-fuer-200-megawatt-rechenzentrum-frank-cube-a-1fe30ab9525696cdf9f0e5b4c4ae7dd8/",
+      "https://www.datacenter-insider.de/argaman-plant-200-megawatt-rechenzentrum-in-birstein-a-43fd5ddc7c8200bdcbb56eded5e2f45d/?cflt=rel",
+      "https://www.zukunft-birstein.de/",
+      "https://www.gnz.de/lokales/main-kinzig-kreis/birstein/18-millionen-fuer-birstein-doch-ein-detail-am-rechenzentrum-spaltet-die-gemeinde-INO6RAT7E5AA3AUSXIJNRACF2E.html?outputType=valid_amp",
+      "https://vorsprung-online.de/mkk/birstein/birstein/birstein-b%C3%BCrgerbegehren-zum-rechenzentrum-eingereicht.html"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Frankfurt 2",
+    "operator": "NorthC",
+    "owner": "Antin Infrastructure Partners",
+    "ownerCountry": "France",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Neu-Isenburg",
+    "lat": 50.04527068,
+    "lon": 8.68601484,
+    "mw": 4.5,
+    "plannedStart": "2027-01-01",
+    "sources": [
+      "https://www.datacentermap.com/germany/frankfurt/northc-frankfurt-2/specs/",
+      "https://www.datacenter-insider.de/northc-kauft-grundstueck-in-neu-isenburg-fuer-frankfurt-2-a-7a29ac12eb92a51ff7c5a9eda85f8c9c/"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Frankfurt 4+5",
+    "operator": null,
+    "owner": "Colt Data Centers",
+    "ownerCountry": "United Kingdom",
+    "type": "Hyperscale",
+    "state": "Hessen",
+    "city": "Wiesbaden",
+    "lat": 50.03102818,
+    "lon": 8.28207824,
+    "mw": 63,
+    "plannedStart": "2028-10-01",
+    "sources": [
+      "https://www.datacenters.com/colt-technologies-frankfurt-4",
+      "https://www.datacentermap.com/germany/frankfurt/colt-frankfurt-5/",
+      "https://www.datacenter-insider.de/colt-dcs-verdreifacht-sich-vier-neue-hyperscaler-rechenzentren-a-1ed8dc0e1454b7a37d1636bfc0110520/",
+      "https://www.coltdatacentres.net/de-DE/our-locations/data-centre-locations-europe/frankfurt-4-and-5",
+      "https://www.coltdatacentres.net/de-DE/press-releases/data-centres/2025/04/german-expansion",
+      "https://baustelle-annabirlestrasse.de/2026/10/22/oktober-2026-reduzierte-arbeiten-in-den-wintermonaten/"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Frankfurt Oder Data FFO AI",
+    "operator": "Frankfurt Data AI GmbH",
+    "owner": "SolWo Holding GmbH",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Brandenburg",
+    "city": "Markendorf (Frankfurt Oder)",
+    "lat": 52.30384548,
+    "lon": 14.47132493,
+    "mw": 350,
+    "plannedStart": null,
+    "sources": [
+      "https://www.rbb24.de/wirtschaft/beitrag/2026/03/brandenburg-frankfurt-oder-markendorf-milliarden-investition-rechenzentrum.html",
+      "https://www.datacenter-insider.de/frankfurt-oder-plant-330-mw-rechenzentrum-a-df996e7e0129c9c589bbf1bdf8fef58c/",
+      "https://www.moz.de/lokales/frankfurt-oder/rechenzentrum-in-frankfurt-oder-plaene-fuer-milliardeninvestition-in-markendorf-78689180.html",
+      "https://www.northdata.de/Frankfurt%20DATA%20FFO%20AI%20GmbH,%20Frankfurt%20(Oder",
+      "https://frankfurtdata.com/",
+      "https://frankfurtdata.com/aktuelles.html"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Fraunhofer-Center for Next Generation High Performance Data Analytics and Computing",
+    "operator": null,
+    "owner": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.",
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 50.72603397,
+    "lon": 7.08447921,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.scai.fraunhofer.de/de/presse/pressemitteilungen/news-08-06-2026.html",
+      "https://anp-ks.de/pages/posts/24-4306-bonn-fraunhofer-scai-225.php"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Freyenstein",
+    "operator": null,
+    "owner": "noya group",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Brandenburg",
+    "city": "Freyenstein",
+    "lat": 53.27804253,
+    "lon": 12.35895577,
+    "mw": 700,
+    "plannedStart": null,
+    "sources": [
+      "https://nein-rz-wittstock.de/",
+      "https://www.datacentermap.com/germany/wittstock/freyenstein-data-center/specs/",
+      "https://www.rbb24.de/wirtschaft/beitrag/2026/04/ostprignitz-ruppin-rechenzentrum-geplant-freyenstein-protest.html",
+      "https://www.datacenter-insider.de/150-hektar-rechenzentrum-bei-freyenstein-geplant-a-80e6983becd4d357bda219938d6695ac/",
+      "https://www.datacenter-insider.de/720-megawatt-grossprojekt-findet-vor-ort-keinen-rueckhalt-a-9ff6140688a02a2ed7c12bce3465210b/"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "GDC - Berlin 2",
+    "operator": "NTT Data",
+    "owner": "NTT",
+    "ownerCountry": "Japan",
+    "type": "Co-Location",
+    "state": "Berlin",
+    "city": "Marienpark",
+    "lat": 52.4383376,
+    "lon": 13.37400277,
+    "mw": 24,
+    "plannedStart": null,
+    "sources": [
+      "https://www.berliner-wirtschaft.de/branchentrends/nachhaltigkeit-fuer-die-cloud-der-boom-der-rechenzentren",
+      "https://services.global.ntt/de-de/services-und-produkte/global-data-centers/globale-standorte/emea/berlin-2-data-center",
+      "https://www.gasag-solution.de/referenzen/marienpark/",
+      "https://www.peeringdb.com/fac/12266",
+      "https://www.datacentermap.com/germany/berlin/ntt-berlin-2/",
+      "https://www.berlin.de/sen/uvk/umwelt/bekanntmachungen/amtliche-veroeffentlichungen/#top"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "gdd Schladen-Werla",
+    "operator": null,
+    "owner": "gdd Green Datacenter Development GmbH & Co. KG",
+    "ownerCountry": "Germany",
+    "type": "Hyperscale",
+    "state": "Niedersachsen",
+    "city": "Schladen-Werla",
+    "lat": 51.98904051,
+    "lon": 10.52306286,
+    "mw": 200,
+    "plannedStart": null,
+    "sources": [
+      "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/grossrechenzentrum-mit-200-megawatt-bei-schladen-geplant-beuchte,aktuellbraunschweig-3740.html",
+      "https://www.linkedin.com/posts/ai-ki-hyperscaler-share-7503727828123713536-bkU5/",
+      "https://www.greendd.de/",
+      "https://regionalheute.de/wolfenbuettel/fuer-cloud-und-ki-im-kreis-wolfenbuettel-entsteht-ein-grossrechenzentrum-wolfenbuettel-1789033907/",
+      "https://www.greendd.de/rechenzentrum-schladen-werla-200-mw/"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Gewerbepark Wesseling-Urfeld",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": "Co-Location",
+    "state": "Nordrhein-Westfalen",
+    "city": "Wesseling-Urfeld",
+    "lat": 50.80262188,
+    "lon": 6.99390704,
+    "mw": 10,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenter-insider.de/rechenzentrums-standort-zwischen-koeln-und-bonn-in-planung-a-565f8b46e3a6c5f325df4839c92c72dc/?cflt=rdt",
+      "https://www.o-sp.de/wesseling/plan?pid=29457"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Google Babenhausen",
+    "operator": "Google",
+    "owner": "Redtec Computing GmbH",
+    "ownerCountry": "United States",
+    "type": "Hyperscale",
+    "state": null,
+    "city": null,
+    "lat": 49.95983714,
+    "lon": 8.96923501,
+    "mw": 45,
+    "plannedStart": null,
+    "sources": [
+      "https://www.op-online.de/region/babenhausen/google-laesst-sich-zeit-mit-rechenzentrum-in-babenhausen-92725211.html",
+      "https://www.facebook.com/photo/?fbid=1391641829673442&set=stellungnahme-der-cdu-babenhausengeplantes-weiteres-rechenzentrum-in-babenhausen"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Green Rocks / FRA1-Mainz",
+    "operator": null,
+    "owner": "Green Mountain KMW",
+    "ownerCountry": "Norway",
+    "type": "Co-Location",
+    "state": "Rheinland-Pfalz",
+    "city": "Mainz",
+    "lat": 50.02709368,
+    "lon": 8.24168947,
+    "mw": 54,
+    "plannedStart": "2026-01-01",
+    "sources": [
+      "https://www.gross-partner.de/die-zusammenarbeit-geht-weiter-gross-partner-gruppe-startet-zweiten-bauabschnitt-des-green-rocks-rechenzentrums-in-mainz/",
+      "https://www.energieatlas.rlp.de/earp/praxisbeispiele/projektsteckbriefe/projekt-steckbriefe/anzeigen/unternehmen/149",
+      "https://www.datacenter-insider.de/36-megawatt-im-datacenter-green-rocks-langfristig-vermietet-a-53aa3e85a3f4137d6b713bd6a744d0dd/?cflt=rdt",
+      "https://www.greenmountain-kmw.com/",
+      "https://merkurist.de/mainz/mega-projekt-auf-ingelheimer-aue-mainzer-rechenzentrum-vermietet-doch-der-mieter-bleibt-geheim_JUSU",
+      "https://www.listenchampion.de/green-mountain-und-kmw-investieren-in-54-mw-rechenzentrum-green-rocks-in-mainz/?gad_source=1&gad_campaignid=23261640907&gclid=EAIaIQobChMIxvfcg5jtlAMVqRkGAB0S-jtDEAAYAiAAEgKhK_D_BwE"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "GreenRock Rothenschirmbach",
+    "operator": null,
+    "owner": "GreenRock Real Estate GmbH",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Sachsen-Anhalt",
+    "city": "Rothenschirmbach",
+    "lat": 51.44583368,
+    "lon": 11.54030702,
+    "mw": 300,
+    "plannedStart": null,
+    "sources": [
+      "https://dserver.bundestag.de/btd/21/049/2104910.pdf",
+      "https://www.mz.de/lokal/eisleben/wegen-rechenzentrum-burger-bitten-haseloff-um-hilfe-4136469",
+      "https://www.mz.de/lokal/eisleben/streit-um-mogliches-300-megawatt-rechenzentrum-in-rothenschirmbach-burgerinitiative-ladt-zur-infoveranstaltung-ein-4231998",
+      "https://greenrock.eu/wp-content/uploads/2026/02/2026-02-20_GreenRock_GR5_Presse.pdf"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Grevenbroich",
+    "operator": "Microsoft",
+    "owner": "Microsoft",
+    "ownerCountry": "United States",
+    "type": "Hyperscale",
+    "state": "Nordrhein-Westfalen",
+    "city": "Grevenbroich",
+    "lat": 51.09051608,
+    "lon": 6.61088613,
+    "mw": null,
+    "plannedStart": "2030-06-01",
+    "sources": [
+      "https://www.wa.de/nordrhein-westfalen/wohl-das-duemmste-microsoft-plant-gigantisches-ki-rechenzentrum-in-nrw-und-erntet-heftige-kritik-94386087.html",
+      "https://www.handelsblatt.com/technik/ki/microsoft-us-konzern-kuendigt-weiteres-rechenzentrum-in-nrw-an/100235272.html",
+      "https://www.grevenbroich.de/detail/news/4199-microsoft-plant-rechenzentrum-in-grevenbroich/",
+      "https://www1.wdr.de/nrw/niederrhein/rhein-kreis-neuss/grevenbroich-kriegt-microsoft-rechenzentrum-100.html",
+      "https://www.facebook.com/reel/879938155178335",
+      "https://www.ferner-alsdorf.de/rechenzentrumsboom-in-nrw-und-die-gesellschaft/"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Hamm/Lippetal",
+    "operator": "QTS",
+    "owner": "Blackstone",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Nordrhein-Westfalen",
+    "city": "Lippetal",
+    "lat": 51.69358618,
+    "lon": 7.97365743,
+    "mw": 200,
+    "plannedStart": "2030-01-01",
+    "sources": [
+      "https://www.immobilienmanager.de/studie-rechenzentren-wachsen-ueber-metropolen-hinaus-05062026",
+      "https://www.hamm.de/gesellschaft-soziales-gesundheit/news/eines-der-groessten-rechenzentren-deutschlands",
+      "https://www.datacenter-insider.de/blackstone-plant-milliarden-campus-in-lippetal-a-019e299b5c3ba479483e15cade25e814/",
+      "https://www1.wdr.de/nachrichten/westfalen-lippe/rat-lippetal-rechenzentrum-100.html",
+      "https://www.wa.de/hamm/viele-fragen-zum-mega-rechenzentrum-betreiber-qts-reagiert-auf-sorgen-der-anwohner-94628271.html?cua_uuid=7130ff07-e81d-32aa-1c71-c074922e801b&utm_source=wa_regwall_a1&utm_medium=wa_overlay_cta_a1&utm_campaign=wa_regwall_desktop&utm_term=94628271&utm_content=viele-fragen-zum-mega-rechenzentrum-betreiber-qts-reagiert-auf-sorgen-der-anwohner&_=SmUNI3EWue"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Hanau",
+    "operator": "Google",
+    "owner": "Google",
+    "ownerCountry": "United States",
+    "type": "Hyperscale",
+    "state": "Hessen",
+    "city": "Hanau",
+    "lat": 50.12342592,
+    "lon": 8.97239368,
+    "mw": null,
+    "plannedStart": "2022-01-01",
+    "sources": [
+      "https://www.op-online.de/region/hanau/google-investiert-milliarden-in-hanau-und-baut-rechenzentrum-aus-94039875.html",
+      "https://www.datacenter-insider.de/google-startet-erweiterung-seines-rechenzentrums-in-hanau-a-257e87ad61ca20a0615c3373dc5cfcff/"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Heidenheim Rechenzentrum",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Bayern",
+    "city": "Heidenheim",
+    "lat": 49.03288952,
+    "lon": 10.74098068,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.nn.de/region/weissenburg/nach-den-neuigkeiten-aus-heidenheim-wollte-hetzner-online-nicht-nach-ellingen-1.14159117",
+      "https://www.nn.de/region/weissenburg/geheim-mail-an-soder-heidenheims-burgermeisterin-will-umweltschutzgebiet-bebauen-lassen-1.14158994",
+      "https://www.nn.de/region/gunzenhausen/aus-arger-entstanden-und-arger-verursacht-heidenheimer-mail-affare-im-gemeinderat-diskutiert-1.14192904"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Herne",
+    "operator": "YEXIO",
+    "owner": "Palladio Partners",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Nordrhein-Westfalen",
+    "city": "Herne",
+    "lat": 51.5461046,
+    "lon": 7.22413247,
+    "mw": 2,
+    "plannedStart": "2027-01-01",
+    "sources": [
+      "https://www.datacenter-insider.de/spatenstich-in-herne-fuer-neues-rechenzentrum-a-11c4536c0324035013ce51ade764551d/",
+      "https://www.baulinks.de/webplugin/2026/0753.php4",
+      "https://www.datacentermap.com/germany/dortmund/yexio-herne/"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "HLRS III",
+    "operator": "Universität Stuttgart",
+    "owner": "Universität Stuttgart",
+    "ownerCountry": "Germany",
+    "type": "University",
+    "state": "Baden-Württemberg",
+    "city": "Stuttgart",
+    "lat": 48.73959603,
+    "lon": 9.09712772,
+    "mw": null,
+    "plannedStart": "2027-01-01",
+    "sources": [
+      "https://www.uni-stuttgart.de/universitaet/aktuelles/meldungen/Grundstein-fuer-Neubau-HLRS-III-gelegt/",
+      "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/start-fuer-das-hoechstleistungsrechenzentrum-an-der-universitaet-stuttgart-1",
+      "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/grundstein-fuer-neues-hochleistungsrechenzentrum-an-uni-stuttgart-100.html",
+      "https://zukunft.hlrs.de/das-neue-hlrs-iii/"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Hofheim-Marxheim FRA1",
+    "operator": "Prime Data Centers",
+    "owner": "Süwag",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Hofheim-Marxheim",
+    "lat": 50.05713778,
+    "lon": 8.43416006,
+    "mw": 30,
+    "plannedStart": "2028-01-01",
+    "sources": [
+      "https://datacenter-group.com/de/news-stories/artikel/neues-gross-rechenzentrum-in-hofheim/",
+      "https://www.suewag.com/corp/medien-und-dialog/newsroom/rechenzentrum-hofheim-baurechtschaffung-abgeschlossen",
+      "https://www.datacenter-insider.de/baurecht-fuer-neues-rechenzentrum-in-hofheim-gesichert-a-850e9226dff0b6842f7a3a9dcb36bfc5/?cflt=rdt",
+      "https://www.datacentermap.com/germany/frankfurt/suwag-hofheim-marxheim-fra1/",
+      "https://www.hofheim.de/fileadmin/dokumente/Leben_in_Hofheim/Planen_Bauen_und_Verkehr/Bebauungsplaene/Marxheim/B-Plan_Nr._150_Begruendung__Rechenzentrum_Marxheim_.pdf&ved=2ahUKEwi_hY2Ez8WVAxXP2QIHHZ-VJvgQFnoECB4QAQ&usg=AOvVaw35j3YAupY7uzs1pUFTX22c",
+      "https://www.datacenter-insider.de/spatenstich-fuer-20-mw-rechenzentrum-in-hofheim-a-fe96f9ca32d948bf47673f7cd8e6b4b0/"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Ignis Wenzenbach",
+    "operator": null,
+    "owner": "Ignis Energy Germany GmbH",
+    "ownerCountry": "Spain",
+    "type": null,
+    "state": "Bayern",
+    "city": "Wenzenbach",
+    "lat": 49.08383562,
+    "lon": 12.14532376,
+    "mw": 300,
+    "plannedStart": null,
+    "sources": [
+      "https://www.mittelbayerische.de/nachrichten/wirtschaft/milliarden-investition-in-die-region-giga-rechenzentrum-bei-regensburg-geplant-21404177",
+      "https://www.wenzenbach.de/aktuelles/alle-meldungen/buergerinfogespraech-zum-moeglichen-rechenzentrum-am-18072026-von-9-bis-10-uhr-am-wertstoffhof/",
+      "https://regensburg.bund-naturschutz.de/aktuelle-meldungen/artikel/petition-gegen-naturzerstoerung-durch-bau-eines-hyperscale-rechenzentrums-in-wenzenbach-bitte-unterschreiben",
+      "https://www.openpetition.de/petition/online/naturzerstoerung-durch-bau-eines-hyperscale-rechenzentrums-in-wenzenbach-verhindern",
+      "https://www.tagesschau.de/inland/gesellschaft/widerstand-gegen-ki-rechenzentrum-100.html",
+      "https://www.idowa.de/regionen/woerth-und-regensburg/landkreis-regensburg/rueckschlag-fuer-mega-projekt-ignis-rechenzentrum-in-wenzenbach-ausgebremst-art-429501"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Industriepark Hinterheide",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 50.62157991,
+    "lon": 7.31010423,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.rhein-zeitung.de/lokales/kreis-neuwied/erpel-sucht-investor-fuer-das-tafelsilber-der-gemeinde_arid-4067757.html",
+      "https://www.rhein-zeitung.de/lokales/kreis-neuwied/bis-zu-700-arbeitsplaetze-im-erpeler-gewerbegebiet_arid-4101944.html",
+      "https://www.cdu-windhagen.de/Antraege_p_75.html"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Jupiter",
+    "operator": null,
+    "owner": "Prime Capital AG",
+    "ownerCountry": "Germany",
+    "type": "Hyperscale",
+    "state": "Brandenburg",
+    "city": "Finsterwalde",
+    "lat": 51.60837143,
+    "lon": 13.72988278,
+    "mw": 300,
+    "plannedStart": null,
+    "sources": [
+      "https://www.finsterwalde.de/loadDocument.phtml?FID=3652.2966.1&Ext=PDF",
+      "https://www.finsterwalde.de/Wirtschaft-Bauen/Stadtentwicklung/Energiekopplungsprojekt/"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Karben-Rendel",
+    "operator": "Kauri Cab",
+    "owner": "Black Rock Real Estate",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Karben",
+    "lat": 50.20231259,
+    "lon": 8.81728124,
+    "mw": 33,
+    "plannedStart": null,
+    "sources": [
+      "https://www.iz.de/projekte/news/-blackrock-und-kauri-cab-sichern-sich-flaeche-und-strom-in-der-wetterau-2000043224",
+      "https://www.faz.net/aktuell/rhein-main/region-und-hessen/karben-spatenstich-fuer-rechenzentrum-im-september-geplant-200673848.html",
+      "https://www.region-frankfurt.de/Services/Presseportal/Pressemitteilungen/Neues-Rechenzentrum-im-Karbener-Stadtteil-Rendel.php?object=&ModID=7&FID=3255.1624.1&NavID=3255.86&La=1"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Katzenfeld",
+    "operator": null,
+    "owner": "Revikon",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Gießen",
+    "lat": 50.60282758,
+    "lon": 8.65774854,
+    "mw": 65,
+    "plannedStart": null,
+    "sources": [
+      "https://www.n-ag.de/deutschland/hessen/giessen/giessen-auf-digitalem-kurs-neues-rechenzentrum-bringt-innovation-und-wachstum/",
+      "https://www.faz.net/aktuell/rhein-main/region-und-hessen/giessen-mehrere-interessenten-fuer-flaeche-fuer-rechenzentrum-accg-200908599.html",
+      "https://www.giessener-anzeiger.de/stadt-giessen/rechenzentrum-im-katzenfeld-65-megawatt-und-900-neue-arbeitsplaetze-geplant-94412282.html",
+      "https://rim.ekom21.de/giessen/vorgang/?__=UGhVM0hpd2NXNFdFcExjZUjTdLGTTEI4HdA0G4oCF4U",
+      "https://www.giessener-allgemeine.de/giessen/rechenzentrum-in-giessen-900-neue-jobs-aber-mehr-strom-als-die-ganze-stadt-94440747.html",
+      "https://www.giessener-allgemeine.de/giessen/milliarden-rechenzentrum-im-katzenfeld-linke-warnt-vor-gefahr-fuer-kinder-94346054.html"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "KI Campus Darmstadt",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Hessen",
+    "city": "Darmstadt",
+    "lat": 49.81860319,
+    "lon": 8.62533614,
+    "mw": 80,
+    "plannedStart": null,
+    "sources": [
+      "https://suedhessen-aktuell.de/neuer-ki-campus-in-darmstadt-was-in-eberstadt-entstehen-soll/",
+      "https://www.darmstadt.de/presseportal/pressemitteilungen/einzelansicht/stadtteil-eberstadt-14",
+      "https://www.politnetz-darmstadt.de/index.php/node/38139"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "KI Rechenzentrum Mertik",
+    "operator": null,
+    "owner": "I-Kubus GmbH",
+    "ownerCountry": "Germany",
+    "type": "Regional",
+    "state": null,
+    "city": null,
+    "lat": 51.78291845,
+    "lon": 11.15180707,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/harz/ki-zentrum-102,veb-mertik-100.html",
+      "https://www.mz.de/lokal/quedlinburg/quedlinburg-mertik-hochhaus-ki-rechenzentrum-4304480"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "KI-Fabrik München",
+    "operator": "Deutsche Telekom",
+    "owner": "Polarise",
+    "ownerCountry": "Germany",
+    "type": "Hyperscale",
+    "state": "Bayern",
+    "city": "München (Tucherpark)",
+    "lat": 48.15178781,
+    "lon": 11.59873027,
+    "mw": 12,
+    "plannedStart": "2026-01-01",
+    "sources": [
+      "https://www.tagesschau.de/wirtschaft/unternehmen/telekom-nvidia-ki-100.html",
+      "https://www.datacenter-insider.de/telekom-ki-fabrik-ein-vorzeigeprojekt-mit-warnfunktion-a-44d5b0203f0b842c95dc90bc452fb0e7/"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "KI-Innovationspark MV „TT Energy Vision“",
+    "operator": null,
+    "owner": "terahash.teherani GmbH",
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 53.55431473,
+    "lon": 10.9181296,
+    "mw": 10,
+    "plannedStart": null,
+    "sources": [
+      "https://terahash.space/ki-innovationspark-terahash-teherani/",
+      "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/luettow-valluhn-neues-konzept-fuer-nutzung-von-erneuerbaren-energien,mvregioschwerin-4734.html"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "KI-Rechenzentrum Leipzig",
+    "operator": "Universität Leipzig",
+    "owner": "Universität Leipzig",
+    "ownerCountry": "Germany",
+    "type": "University",
+    "state": "Sachsen",
+    "city": "Leipzig",
+    "lat": 51.31826119,
+    "lon": 12.40285892,
+    "mw": 1.4,
+    "plannedStart": "2028-01-01",
+    "sources": [
+      "https://www.uni-leipzig.de/newsdetail/artikel/ki-rechenzentrum-fertig-geplant-bau-und-uebergabe-bis-2028-2026-04-17"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "KI-Rechenzentrum Neckarwestheim",
+    "operator": "IPAI",
+    "owner": "Schwarz-Gruppe",
+    "ownerCountry": "Germany",
+    "type": "Hyperscale",
+    "state": "Baden-Württemberg",
+    "city": "Heilbronn (Neckarwestheim)",
+    "lat": 49.182232,
+    "lon": 9.19107248,
+    "mw": null,
+    "plannedStart": "2027-01-01",
+    "sources": [
+      "https://www.tagesschau.de/wirtschaft/ki-zentrum-ipai-100.html",
+      "https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/heilbronn-ipai-ki-campus-spatenstich-kanzler-dieter-schwarz-stiftung-100.html"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "KIT Rechenzentrum",
+    "operator": null,
+    "owner": "Karlsruhe Institute of Technology",
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 49.09264447,
+    "lon": 8.43557811,
+    "mw": 2,
+    "plannedStart": null,
+    "sources": [
+      "https://www.swr.de/swraktuell/baden-wuerttemberg/karlsruhe/kit-baut-neues-rechenzentrum-fuer-ki-und-wissenschaftliches-rechnen-100.html",
+      "https://www.kit.edu/kit/pi_2026_076_neues-ki-rechenzentrum-am-kit.php"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Lahr",
+    "operator": "LEITWERK Rechenzentren",
+    "owner": "Q-Fox",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Baden-Württemberg",
+    "city": "Lahr",
+    "lat": 48.347947,
+    "lon": 7.824441,
+    "mw": 1,
+    "plannedStart": "2027-01-01",
+    "sources": [
+      "https://www.leitwerk.de/blog/bau-des-groessten-rechenzentrums-in-der-region-hat-begonnen/",
+      "https://www.e-werk-mittelbaden.de/presse/grundsteinlegung-rechenzentrum-lahr",
+      "https://www.badencloud.de/rechenzentren/rechenzentrum-lahr/richtfest-rechenzentrum-lahr/"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Langenhorn",
+    "operator": null,
+    "owner": "Uniq Land Development GmbH",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Schleswig-Holstein",
+    "city": "Langenhorn",
+    "lat": 54.6948538,
+    "lon": 8.97233803,
+    "mw": 150,
+    "plannedStart": "2029-01-01",
+    "sources": [
+      "https://www.bund-sh.de/publikationen/detail/publication/rechenzentren-raumvertraeglich-oekologisch-verantwortbar-und-standortgerecht/",
+      "https://www.shz.de/lokales/bredstedt/artikel/mega-rechenzentrum-in-langenhorn-buerger-stellen-forderungen-50794264",
+      "https://www.shz.de/lokales/bredstedt/artikel/rechenzentrum-in-nordfriesland-was-ist-zum-xxl-projekt-bekannt-50771756",
+      "https://www.shz.de/lokales/husum/artikel/nordfriesland-mega-rechenzentrum-sorgt-in-langenhorn-fuer-angst-50786271",
+      "https://www.ndr.de/nachrichten/schleswig-holstein/rechenzentren-boom-in-sh-was-bedeutet-fuer-anwohner,rechenzentren-108.html",
+      "https://www.ndr.de/nachrichten/schleswig-holstein/rechenzentren-in-nordfriesland-das-planen-die-investoren,rechenzentrum-langenhorn-100.html"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Lübbenau (\"Home of STACKIT\")",
+    "operator": "STACKIT",
+    "owner": "Schwarz Digits",
+    "ownerCountry": "Germany",
+    "type": "Hyperscale",
+    "state": "Brandenburg",
+    "city": "Lübbenau",
+    "lat": 51.85783043,
+    "lon": 13.96479217,
+    "mw": 200,
+    "plannedStart": "2027-01-01",
+    "sources": [
+      "https://www.lr-online.de/lausitz/luebbenau/datacenter-luebbenau-so-weit-ist-schwarz-digits-mit-dem-bau-des-rechenzentrums-79080574.html",
+      "https://www.rbb24.de/wirtschaft/beitrag/2025/11/brandenburg-oberspreewald-lausitz-luebbenau-rechenzentrum-discounter-spatenstich.html",
+      "https://www.entwicklungsstadt.de/datacenter-auf-kraftwerksgelaende-im-spreewald-entsteht-ein-moderner-digitalstandort/",
+      "https://schwarz-digits.de/schwarz-digits-datacenter-luebbenau",
+      "https://table.media/ceo/grafik-des-tages/hier-baut-deutschland-an-den-themen-der-zukuft",
+      "https://live.deutsche-boerse.com/nachrichten/Neues-Rechenzentrum-soll-Luebbenau-mit-Waerme-versorgen-d50a55bd-8b61-48b9-9702-25a63bce909a"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Lyten Heide",
+    "operator": null,
+    "owner": "Lyten GmbH",
+    "ownerCountry": "United States",
+    "type": "Enterprise",
+    "state": null,
+    "city": null,
+    "lat": 54.19595252,
+    "lon": 9.05392092,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.bund-sh.de/publikationen/detail/publication/rechenzentren-raumvertraeglich-oekologisch-verantwortbar-und-standortgerecht/",
+      "https://www.electrive.net/2026/03/18/lyten-batteriefabrik-auf-northvolt-gelaende-in-heide-soll-2028-in-betrieb-gehen/",
+      "https://table.media/berlin/news/serie-zu-kommunen-im-stresstest-heide-wagt-neuen-anlauf-nach-northvolt-pleite",
+      "https://www.spiegel.de/wirtschaft/unternehmen/lyten-will-auf-dem-northvolt-gelaende-rund-1000-arbeitsplaetze-schaffen-a-d61e6d6b-42b0-4b40-b037-9fc036453990",
+      "https://www.autohaus.de/nachrichten/autohandel/nach-uebernahme-von-northvolt-lyten-plant-batterie-neustart-in-heide-3779922"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "maincubes FRA03",
+    "operator": null,
+    "owner": "maincubes one GmbH",
+    "ownerCountry": null,
+    "type": null,
+    "state": "Hessen",
+    "city": "Schwalbach",
+    "lat": 50.16075244,
+    "lon": 8.534587,
+    "mw": 8,
+    "plannedStart": "2027-06-01",
+    "sources": [
+      "https://www.datacentermap.com/germany/frankfurt/maincubes-fra03/specs/",
+      "https://www.datacenter-insider.de/maincubes-nimmt-ersten-bauabschnitt-von-fra03-in-betrieb-a-95df5d6a298a4dd8aa2b1c444f2eef28/"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "maincubes FRA04",
+    "operator": "maincubes",
+    "owner": "maincubes Holding & Service GmbH",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Dietzenbach",
+    "city": null,
+    "lat": 50.02189129,
+    "lon": 8.79560178,
+    "mw": 40,
+    "plannedStart": "2029-01-01",
+    "sources": [
+      "https://www.maincubes.com/en/data-centers/hyperscale-data-center-fra04/",
+      "https://www.datacentermap.com/germany/frankfurt/maincubes-fra04/"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Maintal",
+    "operator": "NorthC",
+    "owner": "Antin Infrastructure Partners",
+    "ownerCountry": "France",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Maintal",
+    "lat": 50.13151876,
+    "lon": 8.86760705,
+    "mw": 8.5,
+    "plannedStart": "2028-06-01",
+    "sources": [
+      "https://www.hanauer.de/region/maintal/north-baut-gegenueber-globus-drittes-rechenzentrum-in-maintal-94330822.html"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Mainzer Landstraße 500 (FRA33)",
+    "operator": "Digital Realty",
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": "Hattersheim am Main",
+    "lat": 50.0562211,
+    "lon": 8.4576145,
+    "mw": 40,
+    "plannedStart": null,
+    "sources": []
+  },
+  {
+    "id": 115,
+    "name": "Marienpark Campus (BERLIN1-4)",
+    "operator": null,
+    "owner": "VIRTUS",
+    "ownerCountry": "United Kingdom",
+    "type": "Co-Location",
+    "state": "Berlin",
+    "city": "Marienpark",
+    "lat": 52.43980904,
+    "lon": 13.36782752,
+    "mw": 57.6,
+    "plannedStart": "2026-01-01",
+    "sources": [
+      "https://www.datacenter-insider.de/grundsteinlegung-fuer-vier-virtus-datacenter-im-berliner-marienpark-a-6e6f15dbddcba2ec39b67876f520ec91/",
+      "https://www.datacentermap.com/germany/berlin/virtus-marienpark-campus/",
+      "https://zeitschrift-suburban.de/sys/index.php/suburban/article/view/1056/1586"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Maschen/Seevetal",
+    "operator": null,
+    "owner": "Revitalis Development GmbH",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Hamburg",
+    "city": "Maschen",
+    "lat": 53.3917194,
+    "lon": 10.04260349,
+    "mw": 8,
+    "plannedStart": null,
+    "sources": [
+      "https://rechenzentrum-maschen.de/was-ist-geplant/",
+      "https://www.kreiszeitung-wochenblatt.de/seevetal/c-wirtschaft/wohnungen-gewerbe-feuerwehr-und-rechner_a408031",
+      "https://rechenzentrum-seevetal.de/",
+      "https://rechenzentrum-maschen.de/",
+      "https://www.ndr.de/nachrichten/niedersachsen/lueneburg_heide_unterelbe/neues-rechenzentrum-in-maschen-viele-offene-fragen%2Cmaschen-100.html"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Multiply AG Krumpa",
+    "operator": null,
+    "owner": "MULTIPLY AG",
+    "ownerCountry": "Germany",
+    "type": "Enterprise",
+    "state": null,
+    "city": null,
+    "lat": 51.28912571,
+    "lon": 11.86177865,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.mz.de/lokal/merseburg/datencenter-krumpa-investition-datenspeicherung-berliner-firma-regionalentwicklung-3848316",
+      "https://www.golem.de/news/mitteldeutsche-region-netzkapazitaet-koennte-ki-rechenzentrumsbau-ausbremsen-2506-197423.html",
+      "https://dserver.bundestag.de/btd/21/049/2104910.pdf",
+      "https://www.facebook.com/mitteldeutschezeitungmerseburg/posts/bei-einer-b%C3%BCrgerinformationsveranstaltung-beantworteten-die-unternehmer-der-berl/1203091018489627/"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "MWH02",
+    "operator": "Mainova WebHouse",
+    "owner": "Blackstone",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Langen",
+    "lat": 50.00049903,
+    "lon": 8.64996304,
+    "mw": 20,
+    "plannedStart": "2028-01-01",
+    "sources": [
+      "https://www.datacentermap.com/germany/frankfurt/mainova-webhouse-mwh02/specs/",
+      "https://www.zusamme.de/fernwaerme-aus-dem-rechenzentrum/",
+      "https://www.langen.de/de/aktuelles-aus-dem-rathaus/startschuss-fuers-zukunftsprojekt.html"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "nexspace Stuttgart",
+    "operator": null,
+    "owner": "nexspace data centers GmbH",
+    "ownerCountry": null,
+    "type": "Co-Location",
+    "state": null,
+    "city": null,
+    "lat": 48.72462418,
+    "lon": 9.17091611,
+    "mw": 3.4,
+    "plannedStart": null,
+    "sources": [
+      "https://https://bo.de/neues-datencenter-stuttgart-kampft-um-strom-kuhlung-und-datenhoheit//neues-datencenter-stuttgart-kampft-um-strom-kuhlung-und-datenhoheit/",
+      "https://www.nexspace.de/data-centers/stuttgart",
+      "https://sternhoehe.de/"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Nonnendammallee",
+    "operator": null,
+    "owner": "Tristan Capital Partners",
+    "ownerCountry": "United Kingdom",
+    "type": "Co-Location",
+    "state": "Berlin",
+    "city": "Berlin-Spandau",
+    "lat": 52.53768731,
+    "lon": 13.25475061,
+    "mw": 63,
+    "plannedStart": null,
+    "sources": [
+      "https://www.immobilienmanager.de/berlin-aventos-verkauft-rechenzentrums-grundstueck-04122025",
+      "https://www.datacentermap.com/germany/berlin/nonnendammallee-61/",
+      "https://zeitschrift-suburban.de/sys/index.php/suburban/article/view/1056/1586"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "NTT FRA5 + IONOS Rechenzentren-Campus",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Hessen",
+    "city": "Hattersheim",
+    "lat": 50.06911818,
+    "lon": 8.47180383,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.biene-hattersheim.de/wer-wir-sind/",
+      "https://www.fnp.de/lokales/main-taunus/hattersheim-ort87439/ionos-stoppt-bau-in-hattersheim-wegen-klage-gegen-bebauungsplan-94148163.html"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Otto-von-Guericke-Universität Magdeburg Rechenzentrum Nord",
+    "operator": null,
+    "owner": "Otto-von-Guericke-Universität Magdeburg",
+    "ownerCountry": "Germany",
+    "type": "University",
+    "state": null,
+    "city": null,
+    "lat": 52.19763005,
+    "lon": 11.60045955,
+    "mw": 0.66,
+    "plannedStart": null,
+    "sources": [
+      "https://www.industriebau-wernigerode.de/projects/rechenzentrum_nord_md",
+      "https://www.ovgu.de/Universit%C3%A4t/Organisation/Rektorat/Kanzlerin/Dezernate/Technik+und+Bauplanung/Bauma%C3%9Fnahmen+an+der+OVGU/Barleben+Neubau+Rechenzentrum+Nord.html",
+      "https://dserver.bundestag.de/btd/21/049/2104910.pdf",
+      "https://www.facebook.com/OVGU.Magdeburg/posts/in-barleben-entsteht-ein-hochmodernes-rechenzentrum-ein-zentraler-it-knotenpunkt/829893932933371/",
+      "https://wissenschaft.magdeburg.de/System/Aktuelles/Richtkrone-f%C3%BCr-Rechenzentrum.php?ModID=255&FID=574.244.1&kat=574.3"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Penta BER01 + BER02",
+    "operator": null,
+    "owner": "Photon Capital GmbH",
+    "ownerCountry": "Netherlands",
+    "type": null,
+    "state": "Berlin",
+    "city": "Berlin-Mahlsdorf",
+    "lat": 52.53502122,
+    "lon": 13.5236364,
+    "mw": 6.7,
+    "plannedStart": null,
+    "sources": [
+      "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cdn0.scrvt.com/8a7fb8c945e2d564ea89e3facb7da507/ab439128d956ecad/e8927baf2f1d/DataCenter_Katalog.pdf&ved=2ahUKEwjD1uH84-iUAxWh0gIHHQH0MWwQFnoECDEQAQ&usg=AOvVaw3-GCYoBEmIKGV4ncyaNNfs",
+      "https://penta-infra.com/de/rechenzentren/berlin/"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Playmobil Digital",
+    "operator": null,
+    "owner": "geobra Brandstätter GmbH & Co. KG",
+    "ownerCountry": "Germany",
+    "type": "Enterprise",
+    "state": null,
+    "city": null,
+    "lat": 49.40728612,
+    "lon": 10.68402823,
+    "mw": 100,
+    "plannedStart": null,
+    "sources": [
+      "https://www.sueddeutsche.de/bayern/bayern-dietenhofen-playmobil-mittelfranken-li.3570437",
+      "https://www.br.de/nachrichten/bayern/dietenhofen-playmobil-rechenzentrum-blockiert-anthropic-bau,VZGhpTp",
+      "https://www.augsburger-allgemeine.de/bayern/playmobil-plant-digital-campus-rechenzentrum-statt-spielzeugfabrik-115586499",
+      "https://www.spiegel.de/wirtschaft/unternehmen/dietenhofen-geschlossenes-playmobil-werk-soll-rechenzentrum-werden-a-4f8442a6-b2aa-4ee3-b20f-d15f196b5f1d"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Portus Data Centers HH4",
+    "operator": null,
+    "owner": "Portus Data Centers Deutschland GmbH",
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 53.55124548,
+    "lon": 10.04045501,
+    "mw": 20.3,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacentermap.com/germany/hamburg/iphh-hamburg-4/",
+      "https://www.portusdatacenters.com/de/unsere-rechenzentren/hamburg/hh4/"
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Portus Data Centers MUC2",
+    "operator": null,
+    "owner": "Portus Data Centers Deutschland GmbH",
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 48.15859091,
+    "lon": 11.76881002,
+    "mw": 5.5,
+    "plannedStart": null,
+    "sources": [
+      "https://www.portusdatacenters.com/pressrelease/arcus-secures-inaugural-financing-for-portus-data-centers/",
+      "https://www.datacenterdynamics.com/en/news/portus-breaks-ground-on-second-munich-data-center-in-germany/",
+      "https://www.portusdatacenters.com/our-data-centers/munich/muc2/",
+      "https://www.datacentermap.com/germany/munich/portus-data-centers-munich-2/specs/"
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Project Jupiter Data Center",
+    "operator": null,
+    "owner": "Prime Capital AG",
+    "ownerCountry": null,
+    "type": "Hyperscale",
+    "state": null,
+    "city": "Lichterfeld-Schacksdorf",
+    "lat": 51.59925287,
+    "lon": 13.73953917,
+    "mw": 500,
+    "plannedStart": "2027-01-01",
+    "sources": [
+      "https://www.primecapital-ag.com/prime-capital-erwirbt-deutschlands-grostes-integriertes-bess-und-solar-pv-projekt-von-wbs-power-und-schliest-ein-strategisches-joint-venture-fur-ein-hyperscale-rechenzentrum?lang=de",
+      "https://www.datacentermap.com/germany/cottbus/project-jupiter-data-center/",
+      "https://www.photon.info/news/strom-fuer-rechenzentrum-prime-capital-erwirbt-projekt-jupiter/",
+      "https://colomap.com/facilities/project-jupiter-data-center/"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "Rechenzentrum Alzenau",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 50.08629825,
+    "lon": 9.08421286,
+    "mw": 300,
+    "plannedStart": null,
+    "sources": [
+      "https://www.instagram.com/p/DdoF5rENQcY/",
+      "https://www.main-echo.de/region/stadt-kreis-aschaffenburg/plaene-fuer-rechenzentrum-hinter-kulissen-gereift-art-8813531",
+      "https://www.alzenau.de/B%C3%BCrger/Rathaus-Service/Ver%C3%B6ffentlichungen/Pressemeldungen-Aktuelles/Einladung-zur-B%C3%BCrgerversammlung-im-Stadtteil-H%C3%B6rstein.php?object=tx,2413.4.1&ModID=7&FID=2413.7926.1&NavID=2413.44&startkat=1.218"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "Rechenzentrum am Umspannwerk Haurup-West",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 54.7157489,
+    "lon": 9.31377647,
+    "mw": 200,
+    "plannedStart": null,
+    "sources": [
+      "https://gemeinde-handewitt.ris-portal.de/suche?q=Rechenzentrum",
+      "https://tendigo.de/geplante-ausschreibungen/kreis-schleswig-flensburg/slfl-ki-rechenzentrum-handewitt-haurup"
+    ]
+  },
+  {
+    "id": 130,
+    "name": "Rechenzentrum Campus Lausitz",
+    "operator": null,
+    "owner": "Rechenzentrum Campus Lausitz GmbH",
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 51.58612572,
+    "lon": 14.48215717,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://tendigo.de/geplante-ausschreibungen/brandenburg/bb-rechenzentrumscampus-bloischdorf-felixsee",
+      "https://bi.amt-doebern-land.com/vo0050.php?__kvonr=4267",
+      "https://www.northdata.de/Rechenzentrum+Campus+Lausitz+GmbH"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Rechenzentrum Eiche",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 52.56613313,
+    "lon": 13.59451264,
+    "mw": 100,
+    "plannedStart": null,
+    "sources": [
+      "https://www.ahrensfelde.de/portal/bekanntmachungen/fruehzeitige-beteiligung-zum-bebauungsplan-rechenzentrum-eiche--900000451-30601.html",
+      "https://www.ahrensfelde.de/regional/bauleitplanung/bebauungsplan-rechenzentrum-eiche-900000063-30601.html?plantyp=900000063&titel=Bebauungsplan+%22Rechenzentrum+Eiche%22",
+      "https://tendigo.de/geplante-ausschreibungen/brandenburg/bb-rechenzentrum-eiche-ahrensfelde",
+      "https://www.moz.de/lokales/bernau/rechenzentrum-in-eiche-was-noch-zwischen-planung-und-baustart-steht-79623955.html"
+    ]
+  },
+  {
+    "id": 132,
+    "name": "Rechenzentrum Groß-Gerau Lausböhl",
+    "operator": "Vantage Data Centers",
+    "owner": "DigitalBridge",
+    "ownerCountry": "United States",
+    "type": null,
+    "state": "Hessen",
+    "city": "Groß Gerau",
+    "lat": 49.90920306,
+    "lon": 8.49229043,
+    "mw": 160,
+    "plannedStart": null,
+    "sources": [
+      "https://rim.ekom21.de/gross-gerau/vorgang/?__=UGhVM0hpd2NXNFdFcExjZfYdhCUa5Y9ouL8-RSLQoWs",
+      "https://www.hessenschau.de/politik/kommunalwahlen/internetknoten-rhein-main-gross-gerau-sagt-nein-zu-diesem-xxl-rechenzentrum--v1,kom26-gross-gerau-rechenzentrum-100.html",
+      "https://www.datacentermap.com/germany/frankfurt/vantage-fra5-campus/specs/",
+      "https://www.hessenschau.de/wirtschaft/rechenzentrum-in-gross-gerau-endgueltig-vom-tisch-investor-zieht-angebot-zurueck-v1,gross-gerau-rechenzentrum-100.html"
+    ]
+  },
+  {
+    "id": 133,
+    "name": "Rechenzentrum Heidemühle",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Brandenburg",
+    "city": "Heidemühle/Hoppegarten",
+    "lat": 52.4832626,
+    "lon": 13.63274992,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://web.archive.org/web/20240927134909/https://heidem%C3%BChle-info.de/",
+      "https://www.moz.de/lokales/strausberg/rechenzentrum-in-hoppegarten-anwohner-und-gruene-von-waldesruh-befuerchten-schaeden-fuer-umwelt-73565773.html",
+      "https://www.moz.de/lokales/strausberg/rechenzentrum-in-hoppegarten-politik-gegen-verwaltung-wie-endet-der-streit-78320157.html",
+      "https://www.spd-hoppegarten-neuenhagen.de/meldungen/rechenzentrum-im-landschaftsschutzgebiet/",
+      "https://www.moz.de/lokales/strausberg/rechenzentrum-in-hoppegarten-ist-das-projekt-in-heidemuehle-vom-tisch-78215757.html"
+    ]
+  },
+  {
+    "id": 134,
+    "name": "Rechenzentrum Industriepark Berlin-Szczecin",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Mecklenburg-Vorpommern",
+    "city": "Pasewalk",
+    "lat": 53.51620156,
+    "lon": 13.95270705,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenter-insider.de/800-millionen-euro-projekt-in-pasewalk-gescheitert-neue-chance-fuer-investoren-a-ff9854ef06b3445c36dcf6d910888ea4/",
+      "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/Pasewalk-Mega-Rechenzentrum-wird-nicht-gebaut,datencenter102.html",
+      "https://www.nordkurier.de/regional/pasewalk/nach-geplatztem-verkauf-neue-anstrengungen-fuer-datenzentrum-in-pasewalk-3361054"
+    ]
+  },
+  {
+    "id": 135,
+    "name": "Rechenzentrum Leipheim",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": "Leipheim",
+    "lat": 48.4369,
+    "lon": 10.2267,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.augsburger-allgemeine.de/guenzburg/neue-arbeitsplaetze-auf-dem-leipheimer-gewerbegebiet-auf-areal-pro-soll-grosses-rechenzentrum-entstehen-110534923"
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Rechenzentrum Luckau",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 51.86982,
+    "lon": 13.799209,
+    "mw": 250,
+    "plannedStart": null,
+    "sources": [
+      "https://ratsinfo.luckau.de/bi/vo0050.asp?__kvonr=2887",
+      "https://ratsinfo.luckau.de/bi/vo0050.asp?__kvonr=2886"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "Rechenzentrum Mainburg",
+    "operator": null,
+    "owner": "Betriebs- und Entwicklungsgesellschaft mbH Mainburg (BEM)",
+    "ownerCountry": "Germany",
+    "type": null,
+    "state": "Bayern",
+    "city": "Mainburg",
+    "lat": 48.65896219,
+    "lon": 11.77995527,
+    "mw": 150,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenterdynamics.com/en/news/data-center-proposed-in-mainburg-germany/",
+      "https://www.regionalreporter.de/regionales/kelheim/zukunftstechnologie-neuen-gewerbegebiet",
+      "https://kelheim.bund-naturschutz.de/ortsgruppen/mainburg",
+      "https://www.oedp-mainburg.de/aktuelles/pressemitteilungen/nachrichtendetails/news/oedp-fordert-aufklaerung-zu-rechenzentrumsplaenen",
+      "https://www.datacenter-insider.de/neues-rechenzentrum-im-bayerischen-mainburg-geplant-a-8b177bdeaa7b81f94c8a33d78b988c74/",
+      "https://www.mittelbayerische.de/lokales/landkreis-kelheim/buerger-gehen-gegen-baugebiet-in-mainburg-auf-die-barrikaden-17799986"
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Rechenzentrum Neuenhagen",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Brandenburg",
+    "city": "Neuenhagen",
+    "lat": 52.54030989,
+    "lon": 13.70294149,
+    "mw": 200,
+    "plannedStart": null,
+    "sources": [
+      "https://www.moz.de/lokales/strausberg/rechenzentrum-in-neuenhagen-geld-der-investoren-fuer-grundstueck-ist-da-was-die-stadt-plant-77510199.html",
+      "https://www.welt.de/regionales/berlin/article235437634/Wassermangel-bremst-Rechenzentrum-in-Neuenhagen-aus.html",
+      "https://www.moz.de/lokales/strausberg/rechenzentrum-in-neuenhagen-neubauprojekt-in-planung-jetzt-gibt-es-neuigkeiten-78453972.html",
+      "https://zeitschrift-suburban.de/sys/index.php/suburban/article/view/1056/1586"
+    ]
+  },
+  {
+    "id": 139,
+    "name": "Rechenzentrum Nürnberg Süd",
+    "operator": null,
+    "owner": "noris network AG",
+    "ownerCountry": null,
+    "type": null,
+    "state": "Bayern",
+    "city": "Nürnberg",
+    "lat": 49.41059174,
+    "lon": 11.13115178,
+    "mw": 30,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenter-insider.de/noris-network-baut-ein-modulares-rechenzentrum-in-nuernberg-a-d197ce66df01098d82066ffb976c80d9/",
+      "https://www.noris.de/unternehmen/standorte-und-anfahrt/",
+      "https://www.noris.de/rechenzentren/nuernberg/sued/"
+    ]
+  },
+  {
+    "id": 140,
+    "name": "Rechenzentrum Seefeld",
+    "operator": null,
+    "owner": "MULTIPLY AG",
+    "ownerCountry": null,
+    "type": "Enterprise",
+    "state": null,
+    "city": null,
+    "lat": 52.61442919,
+    "lon": 13.65746279,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.moz.de/lokales/bernau/rechenzentrum-in-werneuchen-wann-erfolgt-der-baustart-fuer-das-rechenzentrum-79348549.html",
+      "https://bb.beteiligung.diplanung.de/verfahren/cc624da9-65e8-4274-a618-b1969e81abc8/public/detail",
+      "https://www.werneuchen-barnim.de/portal/bekanntmachungen/oeffentliche-bekanntmachung-des-satzungsbeschlusses-zum-bebauungsplan-rechenzentrum-seefeld-ortsteil-seefeld-900000854-30690.html",
+      "https://www.werneuchen-barnim.de/portal/meldungen/oeffentlichkeitsbeteiligung-entwurf-des-bebauungsplanes-rechenzentrum-seefeld--900000705-30690.html",
+      "https://multiply.de/portfolio_page/werneuchen/"
+    ]
+  },
+  {
+    "id": 141,
+    "name": "Rechenzentrum Süderdeich",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 54.20131099,
+    "lon": 8.93433894,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.boyens-medien.de/artikelansicht/datencenter-vor-den-toren-der-stadt-geplant-61026.html",
+      "https://www.amt-buesum-wesselburen.de/allris/vo020_r.asp?VOLFDNR=5145",
+      "https://www.boyens-medien.de/artikelansicht/buerger-aeussern-bedenken-zu-geplanten-rechenzentrum-bauten-60409.html"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Rechenzentrum Wöllstadt",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Hessen",
+    "city": "Wöllstadt",
+    "lat": 50.2810728,
+    "lon": 8.76527881,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.fnp.de/lokales/wetteraukreis/woellstadt/rechenzentrum-soll-kommen-93357715.html",
+      "https://www.instagram.com/p/DTHnZLnANl1/",
+      "https://seecon.de/product/vorstudie-abwaermenutzung-rz-stadt-woellstadt/"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Rechenzentrumscampus Donaustraße Memmingen",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 47.99524752,
+    "lon": 10.17572056,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://netzikon.net/misc/rechenzentren/projekte/rechenzentrumscampus-donaustrasse-memmingen.html",
+      "https://www.kurierverlag.de/memmingen/memminger-stadtrat-metzeler-rechenzentrum-campus-schornstein-planung-wirtschaft-nutzung-gebaeude-94586028.html",
+      "https://www.memmingen.de/aktuelles/singlenews-aktuelles/news/detail/News/rechenzentrum-campus-an-donaustrasse-geplant.html",
+      "https://www.drweb.de/rechenzentrum-memmingen-donaustrasse-campus/"
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Rechenzentrumscampus Gangelt",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Nordrhein-Westfalen",
+    "city": "Gangelt",
+    "lat": 50.99308502,
+    "lon": 5.98712994,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenter-insider.de/neuer-rechenzentrumscampus-in-gangelt-geplant-a-4277f70388f96d1a30497b24046d4cdc/",
+      "https://www.hardwarewartung.com/bisher-unbekannter-investor-plant-rechenzentrum-im-grenzgebiet-zu-den-niederlanden-2/",
+      "https://www.aachener-zeitung.de/lokales/region-heinsberg/gangelt/mega-rechenzentrum-in-gangelt-warum-stockt-das-grossprojekt/112413079.html",
+      "https://www.zo-nws.nl/google-mag-gangelt-datacenter-bouwen"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Regionales Rechenzentrum Erlangen",
+    "operator": "Universität Erlangen-Nürnberg",
+    "owner": "Universität Erlangen-Nürnberg",
+    "ownerCountry": "Germany",
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 49.57390271,
+    "lon": 11.02763649,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.rrze.fau.de/2023/06/neubau-eines-nordbayerischen-hochleistungsrechenzentrums/",
+      "https://www.rrze.fau.de/",
+      "https://www.rrze.fau.de/2025/02/ein-zukunftweisendes-hochleistungsrechenzentrum-fuer-erlangen/"
+    ]
+  },
+  {
+    "id": 146,
+    "name": "rhöncloud DataRock",
+    "operator": "rhöncloud",
+    "owner": "rhöncloud",
+    "ownerCountry": "Germany",
+    "type": "Enterprise",
+    "state": "Hessen",
+    "city": "Eichenzell",
+    "lat": 50.48279151,
+    "lon": 9.72350687,
+    "mw": 2,
+    "plannedStart": "2026-01-01",
+    "sources": [
+      "https://www.datacenter-insider.de/rhoencloud-baut-datarock-rechenzentrum-in-osthessen-a-ad57b48b21baedb0b7406b8d8706f502/",
+      "https://www.eichenzell-aktuell.de/einzelansicht/news/2025/september/zukunftsprojekt-in-eichenzell-spatenstich-fuer-rhoencloud-datarock-1.html",
+      "https://www.instagram.com/p/DZLDtyGDf5l/"
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Rostock",
+    "operator": "Deutsche Telekom",
+    "owner": "Stadt Rostock",
+    "ownerCountry": "Germany",
+    "type": "Government",
+    "state": "Mecklenburg-Vorpommern",
+    "city": "Rostock",
+    "lat": 54.11966488,
+    "lon": 12.1479559,
+    "mw": 0.8,
+    "plannedStart": "2026-01-01",
+    "sources": [
+      "https://www.ndr.de/nachrichten/info/ki-stehen-bald-rechenzentren-in-schleswig-holstein,ndrinfo-14632.html",
+      "https://www.datacenter-insider.de/rostock-startet-bau-des-staedtischen-rechenzentrums-a-5e4dad094dfe6100d41f9c703c494ce6/",
+      "https://rathaus.rostock.de/de/spatenstich_fuer_staedtisches_rechenzentrum/370297",
+      "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock/gegen-cyberangriffe-stadt-rostock-baut-ein-eigenes-rechenzentrum,mvregiorostock-1388.html"
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Sandershäuser Berg",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": "EU",
+    "type": "Co-Location",
+    "state": "Hessen",
+    "city": "Niestetal",
+    "lat": 51.32460092,
+    "lon": 9.57500522,
+    "mw": 100,
+    "plannedStart": null,
+    "sources": [
+      "https://www.datacenter-insider.de/niestetal-schliesst-exklusivvertrag-betreiber-bleibt-vertraulich-a-cb430e3cbe2fec77489c2fec146b5b26/",
+      "https://www.hna.de/lokales/kreis-kassel/niestetal-ort73872/niestetal-schliesst-exklusiv-vertrag-mit-europaeischem-betreiber-94167620.html",
+      "https://www.niestetal.de/gv_niestetal/Rathaus%20&%20Politik/Aktuelles/Rahmenbedingungen%20f%C3%BCr%20m%C3%B6gliches%20Rechenzentrum/"
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Schuby",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": "Co-Location",
+    "state": "Schleswig-Holstein",
+    "city": "Schuby",
+    "lat": 54.5225519,
+    "lon": 9.4319582,
+    "mw": 1400,
+    "plannedStart": null,
+    "sources": [
+      "https://www.ndr.de/nachrichten/schleswig-holstein/rechenzentren-in-schuby-grosse-chancen-riesiger-strombedarf,schuby-104.html",
+      "https://www.schleswig.sitzung-online.de/public/to020?2--anlagenVoHeaderPanel-attachmentsList-1-attachment-link&TOLFDNR=1013234&SILFDNR=1001174",
+      "https://www.schleswig.sitzung-online.de/public/to020?0--attachmentsVo-expandedPanel-content-body-rows-2-cells-2-cell-link&TOLFDNR=1013234&SILFDNR=1001174",
+      "https://www.shz.de/lokales/schleswig/artikel/neue-vereinbarung-wird-die-region-schleswig-zum-silicon-valley-49521347",
+      "https://www.bund-sh.de/publikationen/detail/publication/rechenzentren-raumvertraeglich-oekologisch-verantwortbar-und-standortgerecht/"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Schwerin",
+    "operator": "DVZ-MV",
+    "owner": "DVZ-MV",
+    "ownerCountry": "Germany",
+    "type": "Government",
+    "state": "Mecklenburg-Vorpommern",
+    "city": "Schwerin",
+    "lat": 53.64787136,
+    "lon": 11.38096991,
+    "mw": 1.3,
+    "plannedStart": "2027-01-01",
+    "sources": [
+      "https://www.dvz-mv.de/kundenmagazin/facts-and-figures",
+      "https://sdia.unternehmens.cloud/s/6FKABxg7fn9bqb8",
+      "https://www.instagram.com/p/DbJQk2ajyLT/",
+      "https://www.facebook.com/dvz.mv/videos/-ein-wichtiger-meilenstein-f%C3%BCr-unser-neues-rechenzentrumgemeinsam-mit-rund-200-k/760628620373472/",
+      "https://www.dvz-mv.de/news/startschuss-fuer-neues-rechenzentrum",
+      "https://www.datacenter-insider.de/richtfest-fuer-13-mw-rechenzentrum-des-dvz-a-a87b76f7674b7d8ee895b4b99d3793d6/"
+    ]
+  },
+  {
+    "id": 151,
+    "name": "SDC Berlin 01",
+    "operator": null,
+    "owner": "SDC Capital Partners",
+    "ownerCountry": "United States",
+    "type": "Co-Location",
+    "state": "Brandenburg",
+    "city": "Trebbin",
+    "lat": 52.22489015,
+    "lon": 13.22384582,
+    "mw": 180,
+    "plannedStart": null,
+    "sources": [
+      "https://www.maz-online.de/newsletter/teltow-flaeming-5-in-5/neues-rechenzentrum-scheddin-steht-zur-wiederwahl-bahn-ausfaelle-NJZ63ZR2X5CDXPEGECJBKGDHIA.html",
+      "https://www.golem.de/news/trebbin-brandenburg-rechenzentrum-hat-probleme-wegen-2-meter-schornsteinlaenge-2509-199724.html",
+      "https://sdccapitalpartners.com/investments/",
+      "https://www.maz-online.de/lokales/teltow-flaeming/trebbin/rechenzentren-in-brandenburg-geplantes-data-center-in-trebbin-sorgt-fuer-aufsehen-FFBB4GQNXVGQVBCHJXYU34QNBQ.html"
+    ]
+  },
+  {
+    "id": 152,
+    "name": "Silicon Hünstein",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Thüringen",
+    "city": "Bleicherode",
+    "lat": 51.4311767,
+    "lon": 10.72366252,
+    "mw": 200,
+    "plannedStart": null,
+    "sources": [
+      "https://nnz-online.de/news/news_lang.php?ArtNr=378906",
+      "https://nnz-online.de/news/news_lang.php?ArtNr=375642"
+    ]
+  },
+  {
+    "id": 153,
+    "name": "Stack Infrastructure – Rechenzentrum Babenhausen",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": "Hessen",
+    "city": "Babenhausen",
+    "lat": 49.97236006,
+    "lon": 8.9511026,
+    "mw": 160,
+    "plannedStart": null,
+    "sources": [
+      "https://www.facebook.com/photo/?fbid=1391641829673442&set=stellungnahme-der-cdu-babenhausengeplantes-weiteres-rechenzentrum-in-babenhausen",
+      "https://www.op-online.de/region/babenhausen/rechenzentrum-investor-zieht-sich-von-aumovio-gelaende-zurueck-94385126.html",
+      "https://web.archive.org/web/20260512090843/https://www.datacenter-insider.de/warum-bremst-babenhausen-eine-drei-milliarden-investition-aus-a-c8345638358d80af7eafea8ae27a7e4e/",
+      "https://www.op-online.de/region/babenhausen/streit-um-rechenzentrum-in-babenhausen-auf-aumovio-gelaened-94217234.html"
+    ]
+  },
+  {
+    "id": 154,
+    "name": "SWU Rechenzentrum II",
+    "operator": "Data Center Group",
+    "owner": "SWU TeleNet GmbH",
+    "ownerCountry": "Germany",
+    "type": "Regional",
+    "state": "Baden-Württemberg",
+    "city": "Ulm",
+    "lat": 48.421354,
+    "lon": 9.935908,
+    "mw": 1.6,
+    "plannedStart": "2025-01-01",
+    "sources": [
+      "https://www.datacentermap.com/germany/stuttgart/swu-rechenzentrum-ii/",
+      "https://datacenter-group.com/de/news-stories/artikel/neues-rechenzentrum-staerkt-digitalstandort-ulm/"
+    ]
+  },
+  {
+    "id": 155,
+    "name": "Terra Project Holding GmbH Weißenfels",
+    "operator": null,
+    "owner": "Terra Project Holding GmbH",
+    "ownerCountry": null,
+    "type": null,
+    "state": "Sachsen-Anhalt",
+    "city": "Weißenfels",
+    "lat": 51.2223,
+    "lon": 11.9656,
+    "mw": 100,
+    "plannedStart": null,
+    "sources": [
+      "https://weissenfels-erlebnis.de/PDF/Anlage5_Baugrundgutachten.PDF?ObjSvrID=3678&ObjID=3257&ObjLa=1&Ext=PDF&WTR=1&_ts=1734700416",
+      "https://www.mz.de/lokal/weissenfels/mega-investition-in-weissenfels-berliner-firma-baut-rechenzentrum-3844107"
+    ]
+  },
+  {
+    "id": 156,
+    "name": "Uniper Hesse",
+    "operator": null,
+    "owner": "Uniper",
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": "Großkrotzenburg",
+    "lat": 50.088,
+    "lon": 8.9569,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.op-online.de/region/main-kinzig-kreis/rechenzentren-uniper-plant-neues-kraftwerk-staudinger-und-94415843.html",
+      "https://www.hanauer.de/region/grosskrotzenburg/rechenzentren-uniper-plant-neues-kraftwerk-staudinger-und-94415843.html",
+      "https://www.datacenter-insider.de/uniper-will-in-grosskrotzenburg-einen-rechenzentrumscampus-bauen-a-d78fc809029996d319d84ef5cdefd726/",
+      "https://www.datacentermap.com/germany/frankfurt/uniper-hesse/"
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Universität Augsburg",
+    "operator": null,
+    "owner": "Universität Augsburg",
+    "ownerCountry": null,
+    "type": null,
+    "state": "Bayern",
+    "city": "Augsburg",
+    "lat": 48.3275,
+    "lon": 10.8963,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.augsburger-allgemeine.de/augsburg/die-augsburger-uni-waechst-und-waechst-so-lief-die-erstaunliche-entwicklung-24-02-104400363"
+    ]
+  },
+  {
+    "id": 158,
+    "name": "Verwaltung Saalekreis/ Feuerwehrtechnische Zentrale Blösien",
+    "operator": null,
+    "owner": "Verwaltung Saalekreis",
+    "ownerCountry": "Germany",
+    "type": "Government",
+    "state": null,
+    "city": null,
+    "lat": 51.33218441,
+    "lon": 11.92490164,
+    "mw": null,
+    "plannedStart": "2027-06-01",
+    "sources": [
+      "https://dserver.bundestag.de/btd/21/049/2104910.pdf",
+      "https://www.datacenter-insider.de/landkreis-plant-datacenter-am-standort-der-ftz-bloesien-a-48704f0379034113e2a920ef7bf9933c/",
+      "https://www.mz.de/lokal/merseburg/feuerwehr-modernisierung-saalekreis-ftz-bloesien-4148455"
+    ]
+  },
+  {
+    "id": 159,
+    "name": "VIL DC",
+    "operator": "VIL DC GmbH",
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 50.19203409,
+    "lon": 8.72747493,
+    "mw": 30,
+    "plannedStart": null,
+    "sources": [
+      "https://bad-vilbeler-anzeiger.de/weg-frei-fuers-rechenzentrum/",
+      "https://www.fnp.de/lokales/wetteraukreis/bad-vilbel-ort112595/datacenter-auf-den-weg-gebracht-93032104.html",
+      "https://www.sebastian-wysocki.de/aktuelles/erstes-bad-vilbeler-datacenter-auf-den-weg-gebracht"
+    ]
+  },
+  {
+    "id": 160,
+    "name": "Vogelsdorf",
+    "operator": null,
+    "owner": "ZAE Projekt GmbH",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Brandenburg",
+    "city": "Fredersdorf-Vogelsdorf",
+    "lat": 52.50073447,
+    "lon": 13.74304523,
+    "mw": 72,
+    "plannedStart": null,
+    "sources": [
+      "https://www.rbb24.de/panorama/beitrag/2026/03/rechenzentrum-bau-streit-fredersdorf-Vogelsdorf.html",
+      "https://www.moz.de/lokales/strausberg/rechenzentrum-in-vogelsdorf-wie-der-investor-aengste-der-einwohner-zerstreuen-moechte-78674988.html",
+      "https://www.openpetition.de/petition/online/keine-10-geschossigen-betontuerme-im-alten-vogelsdorf",
+      "https://www.bi-triftweg-vogelsdorf.de/projekt-und-einwaende",
+      "https://www.tagesschau.de/wirtschaft/digitales/rechenzentren-brandenburg-100.html"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "Wilster Rechenzentrum/Batteriespeicher",
+    "operator": null,
+    "owner": "MULTIPLY AG",
+    "ownerCountry": "Germany",
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 53.9223426,
+    "lon": 9.36125011,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.wilstermarsch.sitzung-online.de/public/to010?SILFDNR=1000389&refresh=false",
+      "https://www.shz.de/lokales/wilster/artikel/wilster-stellt-weichen-fuer-rechenzentrum-und-batteriespeicher-51181400",
+      "https://rz-sh.de/standorte/wilster/"
+    ]
+  },
+  {
+    "id": 162,
+    "name": "Wolmirstedt",
+    "operator": null,
+    "owner": "SBB Byte Fortress GmbH",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Sachsen-Anhalt",
+    "city": "Wolmirstedt",
+    "lat": 52.26272814,
+    "lon": 11.63523561,
+    "mw": null,
+    "plannedStart": null,
+    "sources": [
+      "https://www.volksstimme.de/lokal/wolmirstedt/nachster-schritt-zum-rechenzentrum-4242394",
+      "https://www.datacenter-insider.de/sbb-bytefortress-kuendigt-milliarden-rechenzentrum-in-sachsen-anhalt-an-a-7e35bd95ec0e88f57dac36c3abcd6c3b/?cflt=rdt",
+      "https://dserver.bundestag.de/btd/21/049/2104910.pdf"
+    ]
+  },
+  {
+    "id": 163,
+    "name": "Wustermark Campus",
+    "operator": null,
+    "owner": "VIRTUS",
+    "ownerCountry": "United Kingdom",
+    "type": "Co-Location",
+    "state": "Brandenburg",
+    "city": "Wustermark",
+    "lat": 52.53905575,
+    "lon": 12.92568363,
+    "mw": 300,
+    "plannedStart": "2028-01-01",
+    "sources": [
+      "https://www.rbb24.de/panorama/beitrag/2026/05/rechenzentrum-wustermark-havelland.html",
+      "https://www.rbb-online.de/brandenburgaktuell/archiv/20260526_1930/rechenzentrum-wustermark.html",
+      "https://de.virtusdatacentres.com/standorte/deutschland/rechenzentren-berlin-campus-wustermark",
+      "https://www.datacenter-insider.de/virtus-und-50hertz-sichern-netzanschluss-fuer-300-mw-rechenzentrum-a-6166881921e88025f852334adbf63d42/?cflt=rel",
+      "https://zeitschrift-suburban.de/sys/index.php/suburban/article/view/1056/1586"
+    ]
+  },
+  {
+    "id": 164,
+    "name": "Zschortau-Rackwitz",
+    "operator": null,
+    "owner": "am:pm GmbH",
+    "ownerCountry": "Germany",
+    "type": "Co-Location",
+    "state": "Sachsen",
+    "city": "Rackwitz",
+    "lat": 51.47097501,
+    "lon": 12.35609759,
+    "mw": 500,
+    "plannedStart": null,
+    "sources": [
+      "https://www.linksfraktion-nordsachsen.de/presse/news/grossansiedlung-bei-leipzig-entwickler-will-eines-der-groessten-rechenzentren-deutschlands-errichten/",
+      "https://www.datacenterdynamics.com/en/news/500mw-data-center-campus-in-the-works-outside-leipzig-germany/",
+      "https://www.datacenter-insider.de/bei-leipzig-entsteht-ein-500-mw-datacenter-campus-a-0adf3f24580a582baebadfd85d125cbc/",
+      "https://www.gemeinde-rackwitz.de/portal/seiten/rechenzentrum-zschortau-rackwitz-infrastruktur-fuer-die-digitale-zukunft-900000122-27770.html",
+      "https://www.immobilienmanager.de/studie-rechenzentren-wachsen-ueber-metropolen-hinaus-05062026",
+      "https://www.l-iz.de/politik/region/2026/10/geplantes-rechenzentrum-bei-rackwitz-lauter-offene-fragen-zu-netzanschluss-abwaerme-laerm-673470"
+    ]
+  },
+  {
+    "id": 165,
+    "name": "Zukunftsprojekt Morgenrot",
+    "operator": null,
+    "owner": null,
+    "ownerCountry": null,
+    "type": null,
+    "state": null,
+    "city": null,
+    "lat": 51.78813942,
+    "lon": 11.18692568,
+    "mw": 1600,
+    "plannedStart": null,
+    "sources": [
+      "https://www.quedlinburg.de/Bauen-Umwelt-und-Verkehr/Stadtplanung/Zukunftsprojekt-Morgenrot/",
+      "https://buergerforum-qlb.de/quedlinburg/projekt-morgenrot-wir-brauchen-klarheit-ueber-den-wasserverbrauch-des-geplanten-rechenzentrums-am-stadtrand-von-quedlinburg/",
+      "https://session.wes-quedlinburg.de/bi/getfile.php?id=113260&type=do"
+    ]
+  }
+]
