@@ -84,4 +84,14 @@ export function reveal(game, row, col) {
       todo.push(...neighbors(game, cell.row, cell.col));
     }
   }
+    if (allCells(game).every((cell) => cell.mine || cell.revealed)) {
+    game.status = 'won';
+  }
+}
+
+/** Setzt oder entfernt eine Flagge auf einem verdeckten Feld. */
+export function toggleFlag(game, row, col) {
+  const cell = game.cells[row]?.[col];
+  if (game.status !== 'playing' || !cell?.inGame || cell.revealed) return;
+  cell.flagged = !cell.flagged;
 }
