@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
     "scripts": {
-    "data": "node scripts/prepare-data.js",
+    "data": "node scripts/prepare-data.js && node scripts/build-grid.js",
     "test": "node --test"
   },
   "license": "MIT"
