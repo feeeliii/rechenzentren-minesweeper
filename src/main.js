@@ -11,8 +11,8 @@ const SYMBOL_WRONG_FLAG = '❌';
 // Texte über dem Spielfeld, je nach Spielstand
 const MESSAGES = {
   playing: 'Deck alle Felder ohne Rechenzentrum auf. Mit 🚩 markierst du Verdachtsfälle.',
-  lost: 'Du hast ein Rechenzentrum getroffen! So viele sind in Deutschland geplant. Tipp auf ein Rechenzentrum für Details.',
-  won: 'Geschafft! Du hast alle Rechenzentren umgangen. Tipp auf ein Rechenzentrum für Details.',
+  lost: 'Du hast ein Rechenzentrum getroffen! Die Karte zeigt neue Rechenzentrumsprojekte in Deutschland. Tipp auf eins für Details.',
+  won: 'Geschafft! Du hast alle Rechenzentrumsprojekte umgangen. Tipp auf eins für Details.',
 };
 
 // Wartezeit, bevor nach dem Verlieren die Infokarte aufgeht,
@@ -103,10 +103,12 @@ function siteElement(site) {
   el.append(textElement('h3', site.name));
 
   const facts = [
-    ['Betreiber', site.operator ?? site.owner ?? 'unbekannt'],
+    ['Betreiber', site.operator ?? 'unbekannt'],
+    ['Eigentümer', site.owner ?? 'unbekannt'],
+    ['Sitz des Eigentümers', site.ownerCountry ?? 'unbekannt'],
     ['Ort', [site.city, site.state].filter(Boolean).join(', ') || 'unbekannt'],
     ['Leistung', site.mw === null ? 'unbekannt' : `${formatMw.format(site.mw)} MW`],
-    ['Geplanter Start', site.plannedStart ? formatDate.format(new Date(site.plannedStart)) : 'unbekannt'],
+    ['Geplante Inbetriebnahme', site.plannedStart ? formatDate.format(new Date(site.plannedStart)) : 'unbekannt'],
   ];
   const list = document.createElement('dl');
   for (const [label, value] of facts) {
