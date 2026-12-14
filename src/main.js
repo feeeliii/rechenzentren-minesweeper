@@ -7,7 +7,7 @@ const SYMBOL_WRONG_FLAG = '❌';
 
 // Texte über dem Spielfeld, je nach Spielstand
 const MESSAGES = {
-  playing: 'Deck alle Felder ohne Rechenzentrum auf. Rechtsklick setzt eine Flagge.',
+  playing: 'Deck alle Felder ohne Rechenzentrum auf. Mit 🚩 markierst du Verdachtsfälle.',
   lost: 'Du hast ein Rechenzentrum getroffen! So viele sind in Deutschland geplant.',
   won: 'Geschafft! Du hast alle Rechenzentren umgangen.',
 };
@@ -15,11 +15,15 @@ const MESSAGES = {
 const response = await fetch('data/processed/grid.json');
 const grid = await response.json();
 let game = createGame(grid);
+let mode = 'reveal'; // 'reveal' oder 'flag': was ein Tipp aufs Feld bewirkt
 
 const board = document.querySelector('#board');
 const status = document.querySelector('#status');
 const restart = document.querySelector('#restart');
+const modeReveal = document.querySelector('#mode-reveal');
+const modeFlag = document.querySelector('#mode-flag');
 board.style.setProperty('--cols', game.cols);
+board.style.setProperty('--rows', game.rows);
 
 /** Baut das HTML-Element für ein einzelnes Feld. */
 function cellElement(cell) {
@@ -61,34 +65,54 @@ function cellElement(cell) {
   return el;
 }
 
-/** Zeichnet das ganze Spielfeld und die Statuszeile neu. */
+/** Zeichnet das ganze Spielfeld, die Statuszeile und die Knöpfe neu. */
 function render() {
   board.replaceChildren(...game.cells.flat().map(cellElement));
   status.textContent = MESSAGES[game.status];
   restart.hidden = game.status === 'playing';
+  modeReveal.setAttribute('aria-pressed', mode === 'reveal');
+  modeFlag.setAttribute('aria-pressed', mode === 'flag');
+}
+
+/** Liest Reihe und Spalte aus einem Feld-Button. */
+function positionOf(el) {
+  return [Number(el.dataset.row), Number(el.dataset.col)];
 }
 
 render();
 
-// Linksklick: aufdecken
+// Tipp oder Linksklick: je nach Modus aufdecken oder Flagge setzen
 board.addEventListener('click', (event) => {
   const el = event.target.closest('button.cell');
   if (!el) return;
-  reveal(game, Number(el.dataset.row), Number(el.dataset.col));
+  const [row, col] = positionOf(el);
+  if (mode === 'flag') toggleFlag(game, row, col);
+  else reveal(game, row, col);
   render();
 });
 
-// Rechtsklick: Flagge setzen oder entfernen
+// Rechtsklick (Computer): immer Flagge, egal welcher Modus
 board.addEventListener('contextmenu', (event) => {
   const el = event.target.closest('button.cell');
   if (!el) return;
   event.preventDefault(); // kein Browser-Menü öffnen
-  toggleFlag(game, Number(el.dataset.row), Number(el.dataset.col));
+  toggleFlag(game, ...positionOf(el));
+  render();
+});
+
+// Modus wechseln
+modeReveal.addEventListener('click', () => {
+  mode = 'reveal';
+  render();
+});
+modeFlag.addEventListener('click', () => {
+  mode = 'flag';
   render();
 });
 
 // Neues Spiel
 restart.addEventListener('click', () => {
   game = createGame(grid);
+  mode = 'reveal';
   render();
 });
