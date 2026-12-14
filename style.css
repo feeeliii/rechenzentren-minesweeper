@@ -14,3 +14,33 @@
 .outside {
   visibility: hidden;
 }
+
+/* Verdeckte Felder: erhaben, klickbar */
+.cell {
+  background: #c9ced6;
+  border: 1px solid #9aa1ab;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cell:hover {
+  background: #b5bcc7;
+}
+
+/* Aufgedeckte Felder: flach, hell */
+.cell.revealed {
+  background: #f4f5f7;
+  border-color: #dde0e5;
+  cursor: default;
+}
+
+/* Klassische Minesweeper-Farben für die Zahlen */
+.cell[data-n="1"] { color: #1f5fbf; }
+.cell[data-n="2"] { color: #2e7d32; }
+.cell[data-n="3"] { color: #c62828; }
+.cell[data-n="4"] { color: #283593; }
+.cell[data-n="5"] { color: #6d2c1a; }
+.cell[data-n="6"] { color: #00838f; }
+.cell[data-n="7"] { color: #222; }
+.cell[data-n="8"] { color: #757575; }

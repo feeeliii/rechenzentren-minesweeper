@@ -1,5 +1,9 @@
 import { createGame, reveal, toggleFlag } from './game.js';
 
+// Symbole fürs Spielfeld
+const SYMBOL_DATACENTER = '🗄️';
+const SYMBOL_FLAG = '🚩';
+
 const response = await fetch('data/processed/grid.json');
 const grid = await response.json();
 const game = createGame(grid);
@@ -7,6 +11,7 @@ const game = createGame(grid);
 const board = document.querySelector('#board');
 board.style.setProperty('--cols', game.cols);
 
+/** Baut das HTML-Element für ein einzelnes Feld. */
 function cellElement(cell) {
   if (!cell.inGame) {
     const el = document.createElement('div');
@@ -21,10 +26,13 @@ function cellElement(cell) {
 
   if (cell.revealed) {
     el.classList.add('revealed');
-    if (cell.mine) el.textContent = '💥';
-    else if (cell.adjacent > 0) el.textContent = cell.adjacent;
+    if (cell.mine) el.textContent = SYMBOL_DATACENTER;
+    else if (cell.adjacent > 0) {
+      el.textContent = cell.adjacent;
+      el.dataset.n = cell.adjacent;
+    }
   } else if (cell.flagged) {
-    el.textContent = '🚩';
+    el.textContent = SYMBOL_FLAG;
   }
 
   return el;
