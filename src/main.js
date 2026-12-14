@@ -1,4 +1,4 @@
-import { createGame } from './game.js';
+import { createGame, reveal, toggleFlag } from './game.js';
 
 const response = await fetch('data/processed/grid.json');
 const grid = await response.json();
@@ -36,3 +36,21 @@ function render() {
 }
 
 render();
+
+
+// Linksklick: aufdecken
+board.addEventListener('click', (event) => {
+  const el = event.target.closest('button.cell');
+  if (!el) return;
+  reveal(game, Number(el.dataset.row), Number(el.dataset.col));
+  render();
+});
+
+// Rechtsklick: Flagge setzen oder entfernen
+board.addEventListener('contextmenu', (event) => {
+  const el = event.target.closest('button.cell');
+  if (!el) return;
+  event.preventDefault(); // kein Browser-Menü öffnen
+  toggleFlag(game, Number(el.dataset.row), Number(el.dataset.col));
+  render();
+});
